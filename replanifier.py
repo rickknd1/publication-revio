@@ -6,7 +6,7 @@ Règles : un métier une fois par jour au plus, et si possible pas deux jours de
 import collections, datetime as dt, json, sys
 
 HEURES = ["09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "16:00", "17:00", "18:00"]  # 15 h : image ou carrousel
-FAMILLES = {"contours": "barbier", "barbe": "barbier", "coiffeuse": "coiffure", "perruque": "coiffure", "maquilleuse": "maquillage", "repas": "restaurant", "gateau": "patisserie"}
+FAMILLES = {"onglerie": "ongles", "costume": "pressing", "bonbonne": "gaz", "contours": "barbier", "barbe": "barbier", "coiffeuse": "coiffure", "perruque": "coiffure", "maquilleuse": "maquillage", "repas": "restaurant", "gateau": "patisserie"}
 
 
 def style(x):
