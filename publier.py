@@ -50,11 +50,16 @@ def images(it):
     return conteneur({"media_type": "CAROUSEL", "children": ",".join(enfants), "caption": it["description"]}, it)
 
 
+def mots(t):
+    """Instagram retire les lignes vides en trop : on compare les mots, pas les espaces."""
+    return (t or "").split()
+
+
 def deja_en_ligne(it):
     """Même légende publiée depuis moins de 20 h : un passage précédent a publié sans pouvoir l'enregistrer."""
     for m in appel("GET", f"{B}/{IG}/media", {"fields": "id,caption,timestamp", "limit": "25"}).get("data", []):
         age = maintenant - dt.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
-        if age < dt.timedelta(hours=20) and (m.get("caption") or "").strip() == it["description"].strip():
+        if age < dt.timedelta(hours=20) and mots(m.get("caption")) == mots(it["description"]):
             return m["id"]
 
 

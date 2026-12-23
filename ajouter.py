@@ -1,5 +1,5 @@
 """Sur le PC : ajoute des vidéos au plan en ligne.
-  python -P ajouter.py nouvelles.json
+  python ajouter.py nouvelles.json
 nouvelles.json : même format que plan.json (date, heure, video, dossier, description, lieu). Les fichiers sont pris dans le
 dossier des rendus Revio, convertis, envoyés dans la release « medias », puis le plan est poussé."""
 import json, os, subprocess, sys

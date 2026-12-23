@@ -1,6 +1,6 @@
 """Sur le PC : prend le plan local de C:/taf/publication-revio, prépare les fichiers dans medias/ (vidéos au format attendu
 par Meta, images en JPEG) et écrit plan.json et posts.json avec ce qui reste à publier.
-  python -P preparer.py [--plans-seuls]"""
+  python preparer.py [--plans-seuls]"""
 import concurrent.futures as cf, json, os, sys
 from preparer_video import video
 L = "C:/taf/publication-revio"
