@@ -1,0 +1,42 @@
+name: Publication Revio
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"   # secours ; le déclencheur principal est cron-job.org
+  workflow_dispatch:
+    inputs:
+      essai:
+        description: "Vérifier sans rien publier"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: publication
+jobs:
+  publier:
+    # Interrupteur : rien ne part tant que la variable ACTIF du dépôt ne vaut pas « oui ».
+    if: ${{ vars.ACTIF == 'oui' || inputs.essai }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+      META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # dernier état du plan, pour ne jamais republier
+      - name: Essai sans publier
+        if: ${{ inputs.essai }}
+        run: python3 publier.py --essai && python3 repondre.py --essai
+      - name: Reels, images et carrousels
+        if: ${{ !inputs.essai }}
+        run: python3 publier.py
+      - name: Réponses aux commentaires CARTE
+        if: ${{ !inputs.essai && !cancelled() }}
+        run: python3 repondre.py
+      - name: Enregistrer les statuts
+        if: ${{ !inputs.essai && always() }}
+        run: |
+          git config user.name "rickknd1"; git config user.email "kendemrick@gmail.com"
+          git add plan.json posts.json dm_etat.json
+          git diff --cached --quiet || (git commit -q -m "Statuts de publication" && (git push -q || (git pull -q --rebase origin main && git push -q)))
