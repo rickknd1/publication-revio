@@ -8,7 +8,8 @@
   "essai": "non",
   "instagram": "publié 2026-12-23 14:25 · media 18136280146694198",
   "facebook": "programmé (API) 2026-12-23 14:00 · video 1025266276812922",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "3d-blender"
  },
  {
   "date": "2026-12-23",
@@ -19,7 +20,8 @@
   "essai": "non",
   "instagram": "publié 2026-12-23 15:01 · media 18118771829032323",
   "facebook": "programmé (API) 2026-12-23 15:00 · video 2065518314134162",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "montage"
  },
  {
   "date": "2026-12-23",
@@ -30,7 +32,8 @@
   "essai": "non",
   "instagram": "publié 2026-12-23 16:01 · media 18027350294955207",
   "facebook": "programmé (API) 2026-12-23 16:00 · video 1936038254418515",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "3d-blender"
  },
  {
   "date": "2026-12-24",
@@ -41,7 +44,8 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "programmé (API) 2026-12-24 09:00 · video 1962735278442804",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "3d-blender"
  },
  {
   "date": "2026-12-24",
@@ -52,7 +56,8 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "programmé (API) 2026-12-24 10:00 · video 1865977221091323",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "3d-blender"
  },
  {
   "date": "2026-12-24",
@@ -63,7 +68,8 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "programmé (API) 2026-12-24 11:00 · video 1481486657426178",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "3d-blender"
  },
  {
   "date": "2026-12-24",
@@ -74,7 +80,8 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "programmé (API) 2026-12-24 12:00 · video 1586299113529463",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "montage"
  },
  {
   "date": "2026-12-24",
@@ -85,7 +92,8 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "programmé (API) 2026-12-24 13:00 · video 1206437822071135",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "montage"
  },
  {
   "date": "2026-12-24",
@@ -96,7 +104,44 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "programmé (API) 2026-12-24 15:00 · video 1193987023099372",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "montage"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "16:00",
+  "video": "coach_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nEn janvier, tout le monde veut faire du sport. Et en février ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coachsportif #sport",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "dessin"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "17:00",
+  "video": "maillot_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nUn match dure quatre-vingt-dix minutes. Un supporter, c'est toute la vie.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #maillotdefoot #football",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
+ },
+ {
+  "date": "2026-12-24",
+  "heure": "18:00",
+  "video": "creme_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nUn pot de crème te raconte sa vie. Et sa fin.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #cosmetiques #karite",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
   "date": "2026-12-25",
@@ -107,7 +152,8 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "programmé (API) 2026-12-25 09:00 · video 1179278648177264",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
   "date": "2026-12-25",
@@ -118,7 +164,8 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "programmé (API) 2026-12-25 10:00 · video 1807043697801694",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "3d-blender"
  },
  {
   "date": "2026-12-25",
@@ -129,7 +176,8 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "programmé (API) 2026-12-25 11:00 · video 1474416328180308",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "montage"
  },
  {
   "date": "2026-12-25",
@@ -140,7 +188,8 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "programmé (API) 2026-12-25 12:00 · video 2991553541189908",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "3d-blender"
  },
  {
   "date": "2026-12-25",
@@ -151,7 +200,8 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "programmé (API) 2026-12-25 13:00 · video 2239478450279966",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "3d-blender"
  },
  {
   "date": "2026-12-25",
@@ -162,128 +212,188 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 29882851134687354",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2026-12-25",
+  "heure": "16:00",
+  "video": "couture_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nUne cliente, ça tient à un fil.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #couturiere #pagne",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
+ },
+ {
+  "date": "2026-12-25",
+  "heure": "17:00",
+  "video": "basket_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nJe ne compterais pas les paires. Je compterais les pieds.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #baskets #sneakers",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "dessin"
+ },
+ {
+  "date": "2026-12-25",
+  "heure": "18:00",
+  "video": "bijou_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nCombien de tes clientes fêtent leur anniversaire ce mois-ci ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #bijoux #bijouxfemme",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
   "date": "2026-12-26",
   "heure": "09:00",
-  "video": "barbe_dessin_01__vert_henri.mp4",
+  "video": "contours_3d_01__bleu_motion_v2.mp4",
   "dossier": "essais_motion",
-  "description": "Commerçants de Douala et Yaoundé\nSi j'étais barbier, pas une barbe ne repousserait sans que mon client revienne.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbier #barbe",
+  "description": "Commerçants de Douala et Yaoundé\nSi j'étais coiffeur, mes clients reviendraient avant que leurs contours s'effacent.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coiffeur #barbershop",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "douala",
+  "style": "3d-three"
  },
  {
   "date": "2026-12-26",
   "heure": "10:00",
-  "video": "jus_01__vert_bella.mp4",
-  "dossier": "metiers_fidelia",
-  "description": "Commerçants de Douala et Yaoundé\nPOV : ta cliente ne boit plus jamais son bissap ailleurs\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hep Cats, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #jusnaturel #bissap",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-26",
-  "heure": "11:00",
-  "video": "coiffure_01__rouge_ariane.mp4",
-  "dossier": "metiers_fidelia",
-  "description": "Commerçants de Douala et Yaoundé\nPOV : tes clientes ne vont plus jamais se faire tresser chez la voisine\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #tresses #coiffure",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-26",
-  "heure": "12:00",
-  "video": "cafe_3d_01__vert_yves.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nSi j'ouvrais un café, je n'aurais jamais un après-midi vide.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #cafe #coffeeshop",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-26",
-  "heure": "13:00",
-  "video": "restaurant_3d_01__violet_denise.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nTes 50 clients réguliers ne sont pas sur Instagram. Ils sont à trois rues de chez toi.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #restaurant #restaurateur",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-26",
-  "heure": "14:00",
-  "video": "parfum_01__violet_charline.mp4",
-  "dossier": "metiers_fidelia",
-  "description": "Commerçants de Douala et Yaoundé\nPOV : ta cliente ne rachète plus jamais son parfum au marché ✨\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #parfum #parfumerie",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-27",
-  "heure": "09:00",
   "video": "perruque_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nUne belle perruque se remarque. Autant que ça te ramène du monde.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #perruque #meches",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2026-12-27",
-  "heure": "10:00",
-  "video": "pressing_01__violet_gerard.mp4",
-  "dossier": "metiers_fidelia",
-  "description": "Commerçants de Douala et Yaoundé\nPOV : ton client ne dépose plus jamais ses chemises chez le concurrent\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #pressing #blanchisserie",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-27",
+  "date": "2026-12-26",
   "heure": "11:00",
-  "video": "boulangerie_01__bleu_gerard.mp4",
-  "dossier": "metiers_fidelia",
-  "description": "Commerçants de Douala et Yaoundé\nPOV : plus un seul client n'achète son pain chez le voisin\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #boulangerie #boulanger",
+  "video": "cafe_3d_01__vert_yves.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nSi j'ouvrais un café, je n'aurais jamais un après-midi vide.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #cafe #coffeeshop",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "douala",
+  "style": "3d-blender"
  },
  {
-  "date": "2026-12-27",
+  "date": "2026-12-26",
   "heure": "12:00",
-  "video": "ongles_dessin_01.mp4",
+  "video": "telephone_dessin_01.mp4",
   "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nTrois semaines, et l'ongle a poussé. Rappelle-toi à ta cliente.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #ongles #prothesisteongulaire",
+  "description": "Commerçants de Douala et Yaoundé\nVendre un téléphone, c'est juste le niveau un.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #telephone #accessoirestelephone",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
+ },
+ {
+  "date": "2026-12-26",
+  "heure": "13:00",
+  "video": "jus_01__vert_bella.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Commerçants de Douala et Yaoundé\nPOV : ta cliente ne boit plus jamais son bissap ailleurs\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hep Cats, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #jusnaturel #bissap",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "montage"
+ },
+ {
+  "date": "2026-12-26",
+  "heure": "14:00",
+  "video": "maquillage_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nUne mariée se marie une fois. Mais elle a quatre demoiselles d'honneur.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #maquilleuse #makeupartist",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
+ },
+ {
+  "date": "2026-12-26",
+  "heure": "17:00",
+  "video": "restaurant_3d_01__violet_denise.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nTes 50 clients réguliers ne sont pas sur Instagram. Ils sont à trois rues de chez toi.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #restaurant #restaurateur",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2026-12-26",
+  "heure": "18:00",
+  "video": "friperie_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nUne seule veste, dix clientes. Que deviennent les neuf autres ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #friperie #modecameroun",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
   "date": "2026-12-27",
-  "heure": "13:00",
+  "heure": "09:00",
   "video": "shawarma_3d_01__orange_gerard.mp4",
   "dossier": "metiers_3d",
   "description": "Commerçants de Douala et Yaoundé\nLa broche, tu la montes le matin. Ta carte la vide le soir.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #shawarma #streetfood",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2026-12-27",
+  "heure": "10:00",
+  "video": "ongles_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nTrois semaines, et l'ongle a poussé. Rappelle-toi à ta cliente.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #ongles #prothesisteongulaire",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "dessin"
+ },
+ {
+  "date": "2026-12-27",
+  "heure": "11:00",
+  "video": "parfum_01__violet_charline.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Commerçants de Douala et Yaoundé\nPOV : ta cliente ne rachète plus jamais son parfum au marché ✨\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #parfum #parfumerie",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "montage"
+ },
+ {
+  "date": "2026-12-27",
+  "heure": "12:00",
+  "video": "savon_dessin_02.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nTa cliente n'est pas fâchée. Elle a juste oublié ta page.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #savonartisanal #venteenligne",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
   "date": "2026-12-27",
@@ -294,450 +404,71 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "3d-blender"
  },
  {
-  "date": "2026-12-28",
-  "heure": "09:00",
-  "video": "savon_dessin_02.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nTa cliente n'est pas fâchée. Elle a juste oublié ta page.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #savonartisanal #venteenligne",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-28",
-  "heure": "10:00",
-  "video": "ongles_3d_01__rouge_ava.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nPOV : pas un ongle ne repousse sans que ta cliente revienne 💅\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #ongles #nails",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-28",
-  "heure": "11:00",
-  "video": "barbier_prix_3d_01__violet_yves.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nSi j'avais un barbershop, je ne me battrais pas contre ceux à mille francs.\nTu as un barbershop ? Commente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbershop #barbier",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-28",
-  "heure": "12:00",
-  "video": "perruque_dessin_03.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nTu cours après de nouvelles clientes ? Commence par celles qui ont déjà acheté.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hep Cats, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #meches #venteenligne",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-28",
-  "heure": "13:00",
-  "video": "restaurant_3d_01__vert_henri.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nTes 50 clients réguliers ne sont pas sur Instagram. Ils sont à trois rues de chez toi.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #restaurant #restaurateur",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-28",
-  "heure": "14:00",
-  "video": "cafe_3d_01__orange_henri.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nSi j'ouvrais un café, je n'aurais jamais un après-midi vide.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #cafe #coffeeshop",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-29",
-  "heure": "09:00",
-  "video": "savon_dessin_03.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nVendre un savon, c'est bien. Que la cliente revienne chaque mois, c'est mieux.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #savonartisanal #cosmetiquenaturelle",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-29",
-  "heure": "10:00",
-  "video": "parfum_01__vert_ariane.mp4",
-  "dossier": "metiers_fidelia",
-  "description": "Commerçants de Douala et Yaoundé\nPOV : ta cliente ne rachète plus jamais son parfum au marché\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #parfum #parfumerie",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-29",
-  "heure": "11:00",
-  "video": "shawarma_3d_01__violet_denise.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nLa broche, tu la montes le matin. Ta carte la vide le soir.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #shawarma #streetfood",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-29",
-  "heure": "12:00",
-  "video": "ongles_dessin_03.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nLe cahier prend l'eau et ne rappelle personne.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #ongles #prothesisteongulaire",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-29",
-  "heure": "13:00",
-  "video": "contours_3d_01__jaune_will.mp4",
-  "dossier": "contours",
-  "description": "Commerçants de Douala et Yaoundé\nSi j'étais coiffeur, mes clients reviendraient avant que leurs contours s'effacent.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #coiffeur #barbershop",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-29",
-  "heure": "14:00",
-  "video": "coiffure_01__orange_charline.mp4",
-  "dossier": "metiers_fidelia",
-  "description": "Commerçants de Douala et Yaoundé\nPOV : tes clientes ne vont plus jamais se faire tresser chez la voisine\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #tresses #coiffure",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-30",
-  "heure": "09:00",
-  "video": "coiffeuse_domicile_dessin_01.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nPas de vitrine ? Tes clientes sont ta vitrine.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #coiffeuseadomicile #tresses",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-30",
-  "heure": "10:00",
-  "video": "restaurant_3d_01__rouge_yves.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nTes 50 clients réguliers ne sont pas sur Instagram. Ils sont à trois rues de chez toi.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #restaurant #restaurateur",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-30",
-  "heure": "11:00",
-  "video": "barbier_prix_3d_01__rouge_gerard.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nSi j'avais un barbershop, je ne me battrais pas contre ceux à mille francs.\nTu as un barbershop ? Commente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbershop #barbier",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-30",
-  "heure": "12:00",
-  "video": "pressing_01__vert_henri.mp4",
-  "dossier": "metiers_fidelia",
-  "description": "Commerçants de Douala et Yaoundé\nPOV : ton client ne dépose plus jamais ses chemises chez le concurrent\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #pressing #blanchisserie",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-30",
-  "heure": "13:00",
-  "video": "ongles_3d_01__vert_yvette.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nPOV : pas un ongle ne repousse sans que ta cliente revienne 💅\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #ongles #nails",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-30",
-  "heure": "14:00",
-  "video": "boulangerie_01__orange_brian.mp4",
-  "dossier": "metiers_fidelia",
-  "description": "Commerçants de Douala et Yaoundé\nPOV : plus un seul client n'achète son pain chez le voisin\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #boulangerie #boulanger",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-31",
-  "heure": "09:00",
-  "video": "ongles_dessin_02.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nVendredi soir, un ongle cassé, et ton numéro perdu dans ses conversations.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #ongles #ongulaireadomicile",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-31",
-  "heure": "10:00",
-  "video": "cafe_3d_01__rouge_gerard.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nSi j'ouvrais un café, je n'aurais jamais un après-midi vide.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #cafe #coffeeshop",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-31",
-  "heure": "11:00",
-  "video": "shawarma_3d_01__vert_brian.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nLa broche, tu la montes le matin. Ta carte la vide le soir.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #shawarma #streetfood",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-31",
-  "heure": "12:00",
-  "video": "perruque_dessin_02.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nTrois femmes veulent la même perruque. Encore faut-il qu'elles retrouvent ta page.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #perruque #venteenligne",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2026-12-31",
-  "heure": "13:00",
-  "video": "jus_01__vert_ariane.mp4",
-  "dossier": "metiers_fidelia",
-  "description": "Commerçants de Douala et Yaoundé\nPOV : ta cliente ne boit plus jamais son bissap ailleurs\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #jusnaturel #bissap",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2026-12-31",
-  "heure": "14:00",
-  "video": "contours_3d_03__jaune_jessica.mp4",
-  "dossier": "contours",
-  "description": "Commerçants de Douala et Yaoundé\nSi j'étais coiffeur, aucun client ne laisserait ses contours s'effacer.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coiffeur #barbershop",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2027-01-01",
-  "heure": "09:00",
-  "video": "coach_dessin_01.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nEn janvier, tout le monde veut faire du sport. Et en février ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coachsportif #sport",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2027-01-01",
-  "heure": "10:00",
-  "video": "maillot_dessin_01.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nUn match dure quatre-vingt-dix minutes. Un supporter, c'est toute la vie.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #maillotdefoot #football",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2027-01-01",
-  "heure": "11:00",
-  "video": "creme_dessin_01.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nUn pot de crème te raconte sa vie. Et sa fin.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #cosmetiques #karite",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2027-01-01",
-  "heure": "12:00",
-  "video": "couture_dessin_01.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nUne cliente, ça tient à un fil.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #couturiere #pagne",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2027-01-01",
-  "heure": "13:00",
-  "video": "restaurant_3d_01__bleu_brian.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nTes 50 clients réguliers ne sont pas sur Instagram. Ils sont à trois rues de chez toi.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #restaurant #restaurateur",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2027-01-01",
-  "heure": "15:00",
-  "video": "barbier_prix_3d_01__orange_denise.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nSi j'avais un barbershop, je ne me battrais pas contre ceux à mille francs.\nTu as un barbershop ? Commente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbershop #barbier",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2027-01-02",
-  "heure": "09:00",
-  "video": "basket_dessin_01.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nJe ne compterais pas les paires. Je compterais les pieds.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #baskets #sneakers",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2027-01-02",
-  "heure": "10:00",
-  "video": "bijou_dessin_01.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nCombien de tes clientes fêtent leur anniversaire ce mois-ci ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #bijoux #bijouxfemme",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2027-01-02",
-  "heure": "11:00",
-  "video": "telephone_dessin_01.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nVendre un téléphone, c'est juste le niveau un.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #telephone #accessoirestelephone",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2027-01-02",
-  "heure": "12:00",
-  "video": "maquillage_dessin_01.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nUne mariée se marie une fois. Mais elle a quatre demoiselles d'honneur.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #maquilleuse #makeupartist",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2027-01-02",
-  "heure": "13:00",
-  "video": "friperie_dessin_01.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\nUne seule veste, dix clientes. Que deviennent les neuf autres ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #friperie #modecameroun",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "douala"
- },
- {
-  "date": "2027-01-02",
-  "heure": "15:00",
-  "video": "cafe_3d_01__bleu_brian.mp4",
-  "dossier": "metiers_3d",
-  "description": "Commerçants de Douala et Yaoundé\nSi j'ouvrais un café, je n'aurais jamais un après-midi vide.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #cafe #coffeeshop",
-  "essai": "non",
-  "instagram": "à programmer",
-  "facebook": "à programmer",
-  "lieu": "yaounde"
- },
- {
-  "date": "2027-01-03",
-  "heure": "09:00",
+  "date": "2026-12-27",
+  "heure": "16:00",
   "video": "sac_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nOuvre le sac de ta cliente. Rien ne parle de toi.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #sacamain #modefemme",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-03",
-  "heure": "10:00",
+  "date": "2026-12-27",
+  "heure": "18:00",
   "video": "montre_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nÀ midi, il t'achète une montre. À quatorze heures, il a oublié ton nom.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hep Cats, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #montre #lunettes",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-03",
-  "heure": "11:00",
+  "date": "2026-12-28",
+  "heure": "09:00",
+  "video": "coiffure_01__rouge_ariane.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Commerçants de Douala et Yaoundé\nPOV : tes clientes ne vont plus jamais se faire tresser chez la voisine\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #tresses #coiffure",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "montage"
+ },
+ {
+  "date": "2026-12-28",
+  "heure": "10:00",
   "video": "bebe_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nUn bébé change de taille tous les trois mois. Où va sa maman la fois d'après ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #bebe #maman",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-03",
+  "date": "2026-12-28",
   "heure": "12:00",
-  "video": "repas_dessin_01.mp4",
-  "dossier": "dessins",
-  "description": "Commerçants de Douala et Yaoundé\n« On mange quoi, ce soir ? » La question qui fâche toutes les maisons.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #repaslivre #cuisinecamerounaise",
+  "video": "restaurant_3d_01__vert_henri.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nTes 50 clients réguliers ne sont pas sur Instagram. Ils sont à trois rues de chez toi.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #restaurant #restaurateur",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "3d-blender"
  },
  {
-  "date": "2027-01-03",
+  "date": "2026-12-28",
   "heure": "13:00",
   "video": "huile_dessin_01.mp4",
   "dossier": "dessins",
@@ -745,76 +476,239 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-04",
-  "heure": "09:00",
+  "date": "2026-12-28",
+  "heure": "16:00",
   "video": "wax_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nUn mariage, quarante personnes, le même pagne. Et après ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #pagne #wax",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-04",
-  "heure": "10:00",
+  "date": "2026-12-28",
+  "heure": "17:00",
+  "video": "cafe_3d_01__orange_henri.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nSi j'ouvrais un café, je n'aurais jamais un après-midi vide.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #cafe #coffeeshop",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2026-12-28",
+  "heure": "18:00",
   "video": "abaya_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nAvant la fête, ton téléphone sonne sans arrêt. Et le mois d'après ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #abaya #modestfashion",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-04",
+  "date": "2026-12-29",
+  "heure": "10:00",
+  "video": "ongles_3d_01__rouge_ava.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nPOV : pas un ongle ne repousse sans que ta cliente revienne 💅\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #ongles #nails",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2026-12-29",
   "heure": "11:00",
+  "video": "barbe_dessin_01__vert_henri.mp4",
+  "dossier": "essais_motion",
+  "description": "Commerçants de Douala et Yaoundé\nSi j'étais barbier, pas une barbe ne repousserait sans que mon client revienne.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbier #barbe",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
+ },
+ {
+  "date": "2026-12-29",
+  "heure": "13:00",
+  "video": "savon_dessin_03.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nVendre un savon, c'est bien. Que la cliente revienne chaque mois, c'est mieux.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #savonartisanal #cosmetiquenaturelle",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
+ },
+ {
+  "date": "2026-12-29",
+  "heure": "14:00",
+  "video": "shawarma_3d_01__violet_denise.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nLa broche, tu la montes le matin. Ta carte la vide le soir.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #shawarma #streetfood",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2026-12-29",
+  "heure": "16:00",
   "video": "cils_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nCent vingt cils, posés un par un. Trois semaines plus tard, c'est la débandade.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #extensiondecils #cils",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-04",
-  "heure": "12:00",
+  "date": "2026-12-29",
+  "heure": "17:00",
+  "video": "pressing_01__violet_gerard.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Commerçants de Douala et Yaoundé\nPOV : ton client ne dépose plus jamais ses chemises chez le concurrent\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #pressing #blanchisserie",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "montage"
+ },
+ {
+  "date": "2026-12-29",
+  "heure": "18:00",
   "video": "gadget_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nUn client, c'est comme un écouteur. Quand tu vois qu'il manque, il est perdu depuis longtemps.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #gadgets #ecouteurs",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-05",
+  "date": "2026-12-30",
   "heure": "09:00",
+  "video": "perruque_dessin_03.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nTu cours après de nouvelles clientes ? Commence par celles qui ont déjà acheté.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hep Cats, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #meches #venteenligne",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "dessin"
+ },
+ {
+  "date": "2026-12-30",
+  "heure": "11:00",
+  "video": "repas_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\n« On mange quoi, ce soir ? » La question qui fâche toutes les maisons.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #repaslivre #cuisinecamerounaise",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
+ },
+ {
+  "date": "2026-12-30",
+  "heure": "12:00",
+  "video": "cafe_3d_01__rouge_gerard.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nSi j'ouvrais un café, je n'aurais jamais un après-midi vide.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #cafe #coffeeshop",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2026-12-30",
+  "heure": "13:00",
   "video": "robe_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nQuarante robes dans son placard. Trente-neuf ventes perdues pour toi.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #modefemme #robe",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-05",
-  "heure": "10:00",
+  "date": "2026-12-30",
+  "heure": "14:00",
+  "video": "boulangerie_01__bleu_gerard.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Commerçants de Douala et Yaoundé\nPOV : plus un seul client n'achète son pain chez le voisin\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #boulangerie #boulanger",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "montage"
+ },
+ {
+  "date": "2026-12-30",
+  "heure": "16:00",
   "video": "homme_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nUn homme qui déteste faire les boutiques, c'est le client le plus facile à fidéliser.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hep Cats, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #modehomme #chemise",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-05",
+  "date": "2026-12-30",
+  "heure": "18:00",
+  "video": "barbier_prix_3d_01__violet_yves.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nSi j'avais un barbershop, je ne me battrais pas contre ceux à mille francs.\nTu as un barbershop ? Commente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbershop #barbier",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2026-12-31",
+  "heure": "09:00",
+  "video": "ongles_dessin_03.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nLe cahier prend l'eau et ne rappelle personne.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #ongles #prothesisteongulaire",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "dessin"
+ },
+ {
+  "date": "2026-12-31",
+  "heure": "10:00",
+  "video": "shawarma_3d_01__vert_brian.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nLa broche, tu la montes le matin. Ta carte la vide le soir.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #shawarma #streetfood",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2026-12-31",
   "heure": "11:00",
   "video": "fleur_dessin_01.mp4",
   "dossier": "dessins",
@@ -822,142 +716,335 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-05",
+  "date": "2026-12-31",
   "heure": "12:00",
+  "video": "parfum_01__vert_ariane.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Commerçants de Douala et Yaoundé\nPOV : ta cliente ne rachète plus jamais son parfum au marché\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #parfum #parfumerie",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "montage"
+ },
+ {
+  "date": "2026-12-31",
+  "heure": "13:00",
   "video": "menage_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nLa poussière est très fidèle. Elle revient tous les lundis. Et tes clientes ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #menageadomicile #nettoyage",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-05",
-  "heure": "13:00",
+  "date": "2026-12-31",
+  "heure": "16:00",
+  "video": "contours_3d_01__jaune_will.mp4",
+  "dossier": "contours",
+  "description": "Commerçants de Douala et Yaoundé\nSi j'étais coiffeur, mes clients reviendraient avant que leurs contours s'effacent.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #coiffeur #barbershop",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2026-12-31",
+  "heure": "17:00",
   "video": "coffret_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nUn client de passage, c'est un coffret. Un client fidèle, c'est huit coffrets par an.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coffretcadeau #cadeau",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-05",
-  "heure": "15:00",
+  "date": "2027-01-01",
+  "heure": "09:00",
+  "video": "coiffeuse_domicile_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nPas de vitrine ? Tes clientes sont ta vitrine.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #coiffeuseadomicile #tresses",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
+ },
+ {
+  "date": "2027-01-01",
+  "heure": "10:00",
+  "video": "pressing_01__vert_henri.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Commerçants de Douala et Yaoundé\nPOV : ton client ne dépose plus jamais ses chemises chez le concurrent\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #pressing #blanchisserie",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "montage"
+ },
+ {
+  "date": "2027-01-01",
+  "heure": "11:00",
   "video": "photo_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nUne vie, c'est plein de photos. Pourquoi changer de photographe à chaque fois ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #photographe #shootingphoto",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-06",
-  "heure": "09:00",
+  "date": "2027-01-01",
+  "heure": "13:00",
+  "video": "restaurant_3d_01__rouge_yves.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nTes 50 clients réguliers ne sont pas sur Instagram. Ils sont à trois rues de chez toi.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #restaurant #restaurateur",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2027-01-01",
+  "heure": "14:00",
   "video": "pyjama_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nElle est très fidèle. À son vieux pyjama. Pas à ta boutique.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #pyjama #lingerie",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-06",
-  "heure": "10:00",
+  "date": "2027-01-01",
+  "heure": "17:00",
   "video": "deco_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nElle achète un coussin. Tout à coup, le canapé paraît vieux.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #decoration #maison",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-06",
+  "date": "2027-01-01",
+  "heure": "18:00",
+  "video": "cafe_3d_01__bleu_brian.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nSi j'ouvrais un café, je n'aurais jamais un après-midi vide.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #cafe #coffeeshop",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2027-01-02",
+  "heure": "09:00",
+  "video": "ongles_dessin_02.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nVendredi soir, un ongle cassé, et ton numéro perdu dans ses conversations.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #ongles #ongulaireadomicile",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
+ },
+ {
+  "date": "2027-01-02",
   "heure": "11:00",
+  "video": "barbier_prix_3d_01__rouge_gerard.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nSi j'avais un barbershop, je ne me battrais pas contre ceux à mille francs.\nTu as un barbershop ? Commente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbershop #barbier",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2027-01-02",
+  "heure": "12:00",
   "video": "soin_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nDans ton sac, il y a les crèmes et les serviettes. Et la carte de fidélité ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #estheticienne #soinvisage",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-06",
-  "heure": "12:00",
+  "date": "2027-01-02",
+  "heure": "14:00",
   "video": "livre_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nTrente livres par an. Combien chez toi ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #librairie #lecture",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-06",
-  "heure": "13:00",
+  "date": "2027-01-02",
+  "heure": "16:00",
+  "video": "restaurant_3d_01__bleu_brian.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nTes 50 clients réguliers ne sont pas sur Instagram. Ils sont à trois rues de chez toi.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #restaurant #restaurateur",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2027-01-02",
+  "heure": "17:00",
   "video": "enfant_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nCinq ans de vêtements, c'est une cliente en or. Si elle revient.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #modeenfant #maman",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-06",
-  "heure": "15:00",
+  "date": "2027-01-02",
+  "heure": "18:00",
+  "video": "boulangerie_01__orange_brian.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Commerçants de Douala et Yaoundé\nPOV : plus un seul client n'achète son pain chez le voisin\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #boulangerie #boulanger",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "montage"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "09:00",
+  "video": "ongles_3d_01__vert_yvette.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nPOV : pas un ongle ne repousse sans que ta cliente revienne 💅\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #ongles #nails",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "10:00",
+  "video": "perruque_dessin_02.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nTrois femmes veulent la même perruque. Encore faut-il qu'elles retrouvent ta page.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #perruque #venteenligne",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "dessin"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "12:00",
   "video": "repare_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nTroisième écran cassé cette année. C'est ton meilleur client. À condition qu'il te retrouve.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #reparationtelephone #smartphone",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-07",
-  "heure": "09:00",
+  "date": "2027-01-03",
+  "heure": "13:00",
+  "video": "contours_3d_03__jaune_jessica.mp4",
+  "dossier": "contours",
+  "description": "Commerçants de Douala et Yaoundé\nSi j'étais coiffeur, aucun client ne laisserait ses contours s'effacer.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coiffeur #barbershop",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "14:00",
   "video": "jouet_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nIl passe devant ta boutique tous les soirs. Et son argent passe avec lui.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #jouets #papa",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-07",
-  "heure": "10:00",
+  "date": "2027-01-03",
+  "heure": "16:00",
+  "video": "jus_01__vert_ariane.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Commerçants de Douala et Yaoundé\nPOV : ta cliente ne boit plus jamais son bissap ailleurs\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #jusnaturel #bissap",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "montage"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "17:00",
   "video": "epice_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nDouze pots par an. Chez toi, ou chez un autre ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #epices #poivredepenja",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-07",
-  "heure": "11:00",
+  "date": "2027-01-04",
+  "heure": "10:00",
   "video": "bougie_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nUne bougie finit par s'éteindre. Une cliente aussi, si tu ne fais rien.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #bougie #parfumdinterieur",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-07",
+  "date": "2027-01-04",
+  "heure": "11:00",
+  "video": "barbier_prix_3d_01__orange_denise.mp4",
+  "dossier": "metiers_3d",
+  "description": "Commerçants de Douala et Yaoundé\nSi j'avais un barbershop, je ne me battrais pas contre ceux à mille francs.\nTu as un barbershop ? Commente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbershop #barbier",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "3d-blender"
+ },
+ {
+  "date": "2027-01-04",
   "heure": "12:00",
   "video": "lessive_dessin_01.mp4",
   "dossier": "dessins",
@@ -965,120 +1052,143 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-07",
+  "date": "2027-01-04",
   "heure": "13:00",
+  "video": "coiffure_01__orange_charline.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Commerçants de Douala et Yaoundé\nPOV : tes clientes ne vont plus jamais se faire tresser chez la voisine\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #tresses #coiffure",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "montage"
+ },
+ {
+  "date": "2027-01-04",
+  "heure": "14:00",
   "video": "tasse_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nUne tasse, c'est peu. Une cliente fidèle, c'est beaucoup.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #teeshirtpersonnalise #mug",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-07",
-  "heure": "15:00",
+  "date": "2027-01-04",
+  "heure": "18:00",
   "video": "massage_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nSon dos est en béton. Et ses six séances par an, tu les perds.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #massage #bienetre",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-08",
-  "heure": "09:00",
+  "date": "2027-01-05",
+  "heure": "10:00",
   "video": "ordi_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nIl t'achète un ordinateur, et tu ne le revois plus. La souris, le sac, le chargeur, il les paie ailleurs.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #ordinateur #informatique",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-08",
-  "heure": "10:00",
+  "date": "2027-01-05",
+  "heure": "12:00",
   "video": "maquilleuse_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nElle a sept mariages cette année. Sept maquillages, par toi ou par une autre.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #maquilleuse #mariage",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-08",
-  "heure": "11:00",
+  "date": "2027-01-05",
+  "heure": "16:00",
   "video": "sport_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nEn janvier, elle t'achète trois tenues. En février, elle revient ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #tenuedesport #fitness",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-08",
-  "heure": "12:00",
+  "date": "2027-01-05",
+  "heure": "18:00",
   "video": "cuisine_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nElle a déjà sept poêles. C'est ta meilleure cliente, si tu penses à elle.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #cuisine #ustensiles",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-08",
-  "heure": "13:00",
+  "date": "2027-01-06",
+  "heure": "10:00",
   "video": "import_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nDix messages par jour pour une seule vente. Et après le colis, plus rien.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #importchine #dubai",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-08",
-  "heure": "15:00",
+  "date": "2027-01-06",
+  "heure": "13:00",
   "video": "barbier_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nIl se taille la barbe tout seul. Toi, tu perds une visite par mois.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #barbier #barbe",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-09",
-  "heure": "09:00",
+  "date": "2027-01-06",
+  "heure": "16:00",
   "video": "drap_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nCinq ans dans les mêmes draps. Cinq ans sans rien t'acheter.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #lingedelit #draps",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-09",
-  "heure": "10:00",
+  "date": "2027-01-06",
+  "heure": "18:00",
   "video": "cours_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nIl passe de six à quatorze. Et sa mère arrête les cours.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coursadomicile #soutienscolaire",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-09",
+  "date": "2027-01-07",
   "heure": "11:00",
   "video": "crochet_dessin_01.mp4",
   "dossier": "dessins",
@@ -1086,43 +1196,47 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-09",
-  "heure": "12:00",
+  "date": "2027-01-07",
+  "heure": "13:00",
   "video": "karite_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nUn seul pot, et elle ne revient pas. Pourtant, toute la famille se sert dedans.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #karite #gommage",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-09",
-  "heure": "13:00",
+  "date": "2027-01-07",
+  "heure": "16:00",
   "video": "menager_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nUn mixeur, ça dure cinq ans. Cinq ans sans revoir ton client ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #electromenager #maison",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-09",
-  "heure": "15:00",
+  "date": "2027-01-07",
+  "heure": "18:00",
   "video": "graphiste_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nDix-sept versions du logo. Il paie une fois, et tu ne le revois plus.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #graphiste #logo",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-10",
+  "date": "2027-01-08",
   "heure": "09:00",
   "video": "visage_dessin_01.mp4",
   "dossier": "dessins",
@@ -1130,61 +1244,175 @@
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-10",
-  "heure": "10:00",
+  "date": "2027-01-08",
+  "heure": "11:00",
   "video": "formation_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nTu passes ton temps à chercher de nouveaux élèves. Le plus facile à convaincre, tu l'as déjà.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #formationenligne #elearning",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-10",
-  "heure": "11:00",
+  "date": "2027-01-08",
+  "heure": "13:00",
   "video": "entretien_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nSon bidon est vide. Elle va au plus près, et toi, tu perds la vente.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #produitsentretien #menage",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-10",
-  "heure": "12:00",
+  "date": "2027-01-08",
+  "heure": "16:00",
   "video": "barbe_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nIl a trois poils et il t'achète une huile à barbe. Ne ris pas, ce client vaut cher.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #barbe #huileabarbe",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-10",
-  "heure": "13:00",
+  "date": "2027-01-09",
+  "heure": "09:00",
   "video": "cm_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nElle te confie sa page. Au bout d'un mois, elle arrête.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #communitymanager #reseauxsociaux",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "yaounde"
+  "lieu": "yaounde",
+  "style": "dessin"
  },
  {
-  "date": "2027-01-10",
-  "heure": "15:00",
+  "date": "2027-01-09",
+  "heure": "11:00",
   "video": "langue_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nTrois cours d'anglais, puis plus rien. Tu perds une élève.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coursdanglais #langues",
   "essai": "non",
   "instagram": "à programmer",
   "facebook": "à programmer",
-  "lieu": "douala"
+  "lieu": "douala",
+  "style": "dessin"
+ },
+ {
+  "date": "2027-01-09",
+  "heure": "13:00",
+  "video": "coachligne_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nUne séance, elle va mieux, et tu ne la revois plus. Et si elle avait une raison de revenir ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #coaching #coachenligne",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
+ },
+ {
+  "date": "2027-01-09",
+  "heure": "17:00",
+  "video": "impression_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nCinq cents cartes de visite, et il ne revient plus pendant dix ans. Il lui faut pourtant des flyers et des menus.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #imprimerie #cartedevisite",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "dessin"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "09:00",
+  "video": "spa_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nElle vient une fois par an. Le reste de l'année, ta table est vide.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #spa #institutdebeaute",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "11:00",
+  "video": "salle_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nIl paie un mois, il vient deux fois, et le mois suivant il ne paie plus.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #salledesport #fitness",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "dessin"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "14:00",
+  "video": "boutique_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nElle essaie douze robes et n'en achète aucune. Comment la faire revenir ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #boutique #modefemme",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "17:00",
+  "video": "para_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nIl achète un pansement et tu l'oublies. Le savon et le dentifrice, il les prend au supermarché.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #parapharmacie #bienetre",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "dessin"
+ },
+ {
+  "date": "2027-01-11",
+  "heure": "09:00",
+  "video": "parfum_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nSon flacon dure six mois. Dans six mois, elle rachète, mais chez qui ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #parfum #parfumfemme",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
+ },
+ {
+  "date": "2027-01-11",
+  "heure": "12:00",
+  "video": "gateau_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nUn gâteau par an, et tes factures chaque mois. Pourtant, chez elle, ils sont sept.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #gateau #cakedesign",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "dessin"
+ },
+ {
+  "date": "2027-01-11",
+  "heure": "14:00",
+  "video": "jus_dessin_01.mp4",
+  "dossier": "dessins",
+  "description": "Commerçants de Douala et Yaoundé\nUn jus, et il disparaît. Demain, il boira celui d'à côté.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #jusnaturel #jusdefruits",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "dessin"
  }
 ]
