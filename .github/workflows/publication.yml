@@ -12,6 +12,10 @@ on:
         description: "Vidéos Facebook programmées à refaire avec le fichier corrigé (noms séparés par des virgules)"
         type: string
         default: ""
+      annonce:
+        description: "Publier l'annonce unique décrite dans annonce.json"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: publication
@@ -37,6 +41,9 @@ jobs:
         env:
           NOMS: ${{ inputs.remplacer }}
         run: python3 remplacer_facebook.py "$NOMS"
+      - name: Annonce unique
+        if: ${{ !inputs.essai && inputs.annonce }}
+        run: python3 annonce.py
       - name: Reels, images et carrousels
         if: ${{ !inputs.essai && !cancelled() }}
         run: python3 publier.py
@@ -47,5 +54,5 @@ jobs:
         if: ${{ !inputs.essai && always() }}
         run: |
           git config user.name "rickknd1"; git config user.email "kendemrick@gmail.com"
-          git add plan.json posts.json dm_etat.json
+          git add plan.json posts.json dm_etat.json annonce.json
           git diff --cached --quiet || (git commit -q -m "Statuts de publication" && (git push -q || (git pull -q --rebase origin main && git push -q)))
