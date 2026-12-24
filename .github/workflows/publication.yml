@@ -8,6 +8,10 @@ on:
         description: "Vérifier sans rien publier"
         type: boolean
         default: false
+      remplacer:
+        description: "Vidéos Facebook programmées à refaire avec le fichier corrigé (noms séparés par des virgules)"
+        type: string
+        default: ""
 permissions:
   contents: write
 concurrency: publication
@@ -28,8 +32,13 @@ jobs:
       - name: Essai sans publier
         if: ${{ inputs.essai }}
         run: python3 publier.py --essai && python3 repondre.py --essai
+      - name: Retirer les vidéos Facebook à refaire
+        if: ${{ !inputs.essai && inputs.remplacer }}
+        env:
+          NOMS: ${{ inputs.remplacer }}
+        run: python3 remplacer_facebook.py "$NOMS"
       - name: Reels, images et carrousels
-        if: ${{ !inputs.essai }}
+        if: ${{ !inputs.essai && !cancelled() }}
         run: python3 publier.py
       - name: Réponses aux commentaires CARTE
         if: ${{ !inputs.essai && !cancelled() }}
