@@ -6,8 +6,10 @@ import datetime as dt, json, random, re, sys, time, unicodedata
 from meta import B, IG, PAGE, appel
 
 LIEN = "https://fidelite.eoweb.site/creer-un-compte"
+TUTO = "https://fidelite.eoweb.site/tuto"
 MESSAGE = ("Bonjour et merci pour ton commentaire ! 👋\n\n"
            "Voici le lien pour créer la carte de fidélité de ton commerce, gratuitement :\n" + LIEN + "\n\n"
+           "Et le tuto vidéo pour la créer pas à pas :\n" + TUTO + "\n\n"
            "Ça prend deux minutes. Tes clients l'ajoutent dans leur téléphone en scannant un QR code, sans appli à installer.\n\n"
            "Une question ? Réponds simplement à ce message. L'équipe Revio")
 REPONSES = ["C'est envoyé en DM 📩", "Envoyé en DM 📩", "Regarde tes DM 📩", "Le lien est dans tes DM 📩"]
