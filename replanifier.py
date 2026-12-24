@@ -11,6 +11,7 @@ FAMILLES = {"onglerie": "ongles", "costume": "pressing", "bonbonne": "gaz", "con
 
 def style(x):
     v = x["video"]
+    if x.get("style") in ("3d-mixte", "3d-humain"): return x["style"]
     if "_jouet" in v or "_motion" in v: return "3d-three"
     if "_dessin" in v: return "dessin"
     return "montage" if x["dossier"] == "metiers_fidelia" else "3d-blender"
