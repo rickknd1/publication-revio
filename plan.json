@@ -997,6 +997,18 @@
  },
  {
   "date": "2027-01-01",
+  "heure": "16:00",
+  "video": "jusbar_jouet_01.mp4",
+  "dossier": "jouets",
+  "description": "Commerçants de Douala et Yaoundé\nTrois jus par semaine, cent cinquante par an. Il suffit qu'elle revienne au même bar.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #jusnaturel #jusdefruits",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "3d-mixte"
+ },
+ {
+  "date": "2027-01-01",
   "heure": "17:00",
   "video": "deco_dessin_01.mp4",
   "dossier": "dessins",
@@ -1153,6 +1165,18 @@
  },
  {
   "date": "2027-01-03",
+  "heure": "11:00",
+  "video": "fleuriste_jouet_01.mp4",
+  "dossier": "jouets",
+  "description": "Commerçants de Douala et Yaoundé\nUn bouquet en février, puis plus rien. Onze mois de fleurs à récupérer.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #fleuriste #bouquet",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "3d-mixte"
+ },
+ {
+  "date": "2027-01-03",
   "heure": "12:00",
   "video": "repare_dessin_01.mp4",
   "dossier": "dessins",
@@ -1294,6 +1318,18 @@
   "facebook": "à programmer",
   "lieu": "douala",
   "style": "dessin"
+ },
+ {
+  "date": "2027-01-04",
+  "heure": "16:00",
+  "video": "mode_jouet_01.mp4",
+  "dossier": "jouets",
+  "description": "Commerçants de Douala et Yaoundé\nUne robe par mois, douze par an. Elles sortent de quelle boutique ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hep Cats, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #boutique #mode",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "3d-mixte"
  },
  {
   "date": "2027-01-04",
@@ -1606,6 +1642,18 @@
   "facebook": "à programmer",
   "lieu": "yaounde",
   "style": "dessin"
+ },
+ {
+  "date": "2027-01-09",
+  "heure": "14:00",
+  "video": "institut_jouet_01.mp4",
+  "dossier": "jouets",
+  "description": "Commerçants de Douala et Yaoundé\nUn massage par an chez toi, le stress toute l'année. Fais-la revenir chaque mois.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #spa #massage",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "3d-mixte"
  },
  {
   "date": "2027-01-09",
