@@ -721,6 +721,18 @@
  },
  {
   "date": "2026-12-30",
+  "heure": "10:00",
+  "video": "tailleur_jouet_01.mp4",
+  "dossier": "jouets",
+  "description": "Commerçants de Douala et Yaoundé\nSix cérémonies par an, six tenues. Combien sortent de ton atelier ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #couture #tailleur",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "3d-mixte"
+ },
+ {
+  "date": "2026-12-30",
   "heure": "11:00",
   "video": "repas_dessin_01.mp4",
   "dossier": "dessins",
@@ -1045,6 +1057,18 @@
  },
  {
   "date": "2027-01-02",
+  "heure": "13:00",
+  "video": "tresses_jouet_01.mp4",
+  "dossier": "jouets",
+  "description": "Commerçants de Douala et Yaoundé\nNeuf coiffures par an, et une seule chez toi. Les huit autres paient le loyer d'à côté.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #tresses #coiffeuse",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "3d-mixte"
+ },
+ {
+  "date": "2027-01-02",
   "heure": "14:00",
   "video": "livre_dessin_01.mp4",
   "dossier": "dessins",
@@ -1321,6 +1345,18 @@
  },
  {
   "date": "2027-01-05",
+  "heure": "17:00",
+  "video": "barbier_humain_01.mp4",
+  "dossier": "jouets",
+  "description": "Commerçants de Douala et Yaoundé\nVingt-six coupes par an, une seule chez toi. Les vingt-cinq autres ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbier #barbershop",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "yaounde",
+  "style": "3d-humain"
+ },
+ {
+  "date": "2027-01-05",
   "heure": "18:00",
   "video": "cuisine_dessin_01.mp4",
   "dossier": "dessins",
@@ -1378,6 +1414,18 @@
   "facebook": "à programmer",
   "lieu": "yaounde",
   "style": "dessin"
+ },
+ {
+  "date": "2027-01-06",
+  "heure": "17:00",
+  "video": "patissier_jouet_01.mp4",
+  "dossier": "jouets",
+  "description": "Commerçants de Douala et Yaoundé\nHuit anniversaires dans une famille. Un seul gâteau chez toi. Le reste part ailleurs.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hep Cats, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #patisserie #gateau",
+  "essai": "non",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "lieu": "douala",
+  "style": "3d-mixte"
  },
  {
   "date": "2027-01-06",
