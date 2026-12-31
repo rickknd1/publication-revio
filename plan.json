@@ -835,7 +835,7 @@
   "video": "shawarma_3d_01__vert_brian.mp4",
   "dossier": "metiers_3d",
   "description": "Commerçants de Douala et Yaoundé\nLa broche, tu la montes le matin. Ta carte la vide le soir.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #shawarma #streetfood",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 2390719718416384",
   "lieu": "yaounde",
@@ -847,7 +847,7 @@
   "video": "fleur_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nUn bouquet dure une semaine. Un client fidèle, ça dure des années.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #fleuriste #bouquet",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 30733012546286879",
   "lieu": "douala",
@@ -859,7 +859,7 @@
   "video": "parfum_01__vert_ariane.mp4",
   "dossier": "metiers_fidelia",
   "description": "Commerçants de Douala et Yaoundé\nPOV : ta cliente ne rachète plus jamais son parfum au marché\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #parfum #parfumerie",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 2366362960810103",
   "lieu": "douala",
@@ -871,7 +871,7 @@
   "video": "menage_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nLa poussière est très fidèle. Elle revient tous les lundis. Et tes clientes ?\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #menageadomicile #nettoyage",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 1227061759773268",
   "lieu": "yaounde",
@@ -883,7 +883,7 @@
   "video": "lavage_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nIl lave sa voiture avant un rendez-vous. Ensuite, trois mois sans te donner un franc.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #lavageauto #carwash",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 1870079214037143",
   "lieu": "douala",
@@ -895,7 +895,7 @@
   "video": "contours_3d_01__jaune_will.mp4",
   "dossier": "contours",
   "description": "Commerçants de Douala et Yaoundé\nSi j'étais coiffeur, mes clients reviendraient avant que leurs contours s'effacent.\nCommente CARTE, on crée la tienne gratuitement.\n\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #coiffeur #barbershop",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 1643153477133990",
   "lieu": "yaounde",
@@ -907,7 +907,7 @@
   "video": "coffret_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Commerçants de Douala et Yaoundé\nUn client de passage, c'est un coffret. Un client fidèle, c'est huit coffrets par an.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coffretcadeau #cadeau",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 1472502911265106",
   "lieu": "douala",
@@ -919,7 +919,7 @@
   "video": "muscu_jouet_01.mp4",
   "dossier": "jouets",
   "description": "Commerçants de Douala et Yaoundé\nInscrit en janvier, perdu en février. Dix mois d'abonnement qui ne viennent jamais.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #fitness #salledesport",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 1761575475493146",
   "lieu": "douala",
@@ -931,11 +931,13 @@
   "video": "coiffeuse_domicile_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Pas de vitrine ? Tes clientes sont ta vitrine.\nTu coiffes à domicile à Yaoundé ? Ta cliente garde ta carte de fidélité dans son téléphone, sans appli à installer. Un tampon par coiffure, et une bonne raison de te rappeler.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #coiffeuseadomicile #tresses",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 1053471844473987",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-01",
+  "ig_heure": "09:00"
  },
  {
   "date": "2027-01-01",
@@ -943,11 +945,13 @@
   "video": "pressing_01__vert_henri.mp4",
   "dossier": "metiers_fidelia",
   "description": "Ton client ne dépose plus jamais ses chemises chez le concurrent.\nTu as un pressing à Douala ? Chaque dépôt ajoute un tampon sur sa carte, dans son téléphone. Il voit ce qu'il lui manque avant sa récompense, alors il revient chez toi.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #pressing #blanchisserie",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 1897761958078297",
   "lieu": "douala",
-  "style": "montage"
+  "style": "montage",
+  "ig_date": "2027-01-03",
+  "ig_heure": "10:00"
  },
  {
   "date": "2027-01-01",
@@ -955,11 +959,13 @@
   "video": "photo_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Une vie, c'est plein de photos. Pourquoi changer de photographe à chaque fois ?\nTu es photographe à Yaoundé ? Après la séance, ton client repart avec ta carte de fidélité dans son téléphone. Au prochain anniversaire, il sait qui appeler.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #photographe #shootingphoto",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 2758797487906178",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-01",
+  "ig_heure": "11:00"
  },
  {
   "date": "2027-01-01",
@@ -967,11 +973,13 @@
   "video": "gaz_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Sa bouteille est vide, elle appelle le premier numéro trouvé. Ce n'est pas le tien.\nTu livres le gaz à Yaoundé ? Envoie ta carte de fidélité par WhatsApp après la livraison. Elle reste dans le téléphone du client, et c'est toi qu'il retrouve quand la bouteille est vide.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #gaz #livraison",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 1486588030270257",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-01",
+  "ig_heure": "13:00"
  },
  {
   "date": "2027-01-01",
@@ -979,11 +987,13 @@
   "video": "restaurant_3d_01__rouge_yves.mp4",
   "dossier": "metiers_3d",
   "description": "Tes 50 clients réguliers ne sont pas sur Instagram. Ils sont à trois rues de chez toi.\nTu tiens un restaurant à Douala ? Pose un QR code sur la table : le client le scanne et repart avec ta carte dans son téléphone. Quand il passe près de chez toi, elle s'affiche.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #restaurant #restaurateur",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 1935311910791414",
   "lieu": "douala",
-  "style": "3d-blender"
+  "style": "3d-blender",
+  "ig_date": "2027-01-01",
+  "ig_heure": "10:00"
  },
  {
   "date": "2027-01-01",
@@ -991,11 +1001,13 @@
   "video": "pyjama_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Elle est très fidèle. À son vieux pyjama. Pas à ta boutique.\nTu vends des pyjamas à Douala ? Avec une carte de fidélité dans son téléphone, chaque achat la rapproche d'un cadeau. Et si elle ne vient plus, un rappel part tout seul.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #pyjama #lingerie",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 3250765961799294",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-01",
+  "ig_heure": "15:00"
  },
  {
   "date": "2027-01-01",
@@ -1003,11 +1015,13 @@
   "video": "jusbar_jouet_01.mp4",
   "dossier": "jouets",
   "description": "Trois jus par semaine, cent cinquante par an. Il suffit qu'elle revienne au même bar.\nTu as un bar à jus à Yaoundé ? Un tampon par verre, un cadeau quand la carte est pleine. Elle la garde dans son téléphone, à côté de sa carte d'embarquement et de ses billets.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #jusnaturel #jusdefruits",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 2653435658417918",
   "lieu": "yaounde",
-  "style": "3d-mixte"
+  "style": "3d-mixte",
+  "ig_date": "2027-01-01",
+  "ig_heure": "12:00"
  },
  {
   "date": "2027-01-01",
@@ -1015,11 +1029,13 @@
   "video": "deco_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Elle achète un coussin. Tout à coup, le canapé paraît vieux.\nTu vends de la décoration à Yaoundé ? Après le coussin viennent les rideaux, puis la lampe. Ta carte de fidélité reste dans son téléphone et lui rappelle où elle a commencé.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #decoration #maison",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 1125610570528887",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-01",
+  "ig_heure": "16:00"
  },
  {
   "date": "2027-01-01",
@@ -1027,11 +1043,13 @@
   "video": "cafe_3d_01__bleu_brian.mp4",
   "dossier": "metiers_3d",
   "description": "Si j'ouvrais un café, je n'aurais jamais un après-midi vide.\nTu as un café à Yaoundé ? Un après-midi calme, tu envoies un message à tes clients. Il arrive en notification sur leur téléphone, depuis ta carte de fidélité.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #cafe #coffeeshop",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "programmé (API) · video 1572464884933296",
   "lieu": "yaounde",
-  "style": "3d-blender"
+  "style": "3d-blender",
+  "ig_date": "2027-01-01",
+  "ig_heure": "14:00"
  },
  {
   "date": "2027-01-02",
@@ -1039,11 +1057,13 @@
   "video": "ongles_dessin_02.mp4",
   "dossier": "dessins",
   "description": "Vendredi soir, un ongle cassé, et ton numéro perdu dans ses conversations.\nTu fais les ongles à domicile à Yaoundé ? Ta carte de fidélité reste dans son téléphone, avec ton nom dessus. Elle ne fouille plus ses messages pour te retrouver.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #ongles #ongulaireadomicile",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-01",
+  "ig_heure": "17:00"
  },
  {
   "date": "2027-01-02",
@@ -1051,11 +1071,13 @@
   "video": "shawarma_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Deux shawarmas par semaine, ça fait cent par an. Reste à savoir chez qui il les mange.\nTu vends des shawarmas à Douala ? Un tampon par passage, et le prochain cadeau s'affiche sur son téléphone. Rien à installer pour lui, juste un QR code à scanner.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #shawarma #fastfood",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-01",
+  "ig_heure": "18:00"
  },
  {
   "date": "2027-01-02",
@@ -1063,11 +1085,13 @@
   "video": "barbier_prix_3d_01__rouge_gerard.mp4",
   "dossier": "metiers_3d",
   "description": "Si j'avais un barbershop, je ne me battrais pas contre ceux à mille francs.\nTu as un barbershop à Yaoundé ? Il y aura toujours moins cher que toi au coin de la rue. Une carte de fidélité donne à ton client une raison de rester : chaque coupe compte pour son cadeau.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbershop #barbier",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "3d-blender"
+  "style": "3d-blender",
+  "ig_date": "2027-01-02",
+  "ig_heure": "12:00"
  },
  {
   "date": "2027-01-02",
@@ -1075,11 +1099,13 @@
   "video": "soin_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Dans ton sac, il y a les crèmes et les serviettes. Et la carte de fidélité ?\nTu es esthéticienne à domicile à Douala ? Ta cliente scanne le QR code sur ton téléphone, et la carte est dans le sien. Rien à imprimer, rien de plus à porter.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #estheticienne #soinvisage",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-02",
+  "ig_heure": "09:00"
  },
  {
   "date": "2027-01-02",
@@ -1087,11 +1113,13 @@
   "video": "tresses_jouet_01.mp4",
   "dossier": "jouets",
   "description": "Neuf coiffures par an, et une seule chez toi. Les huit autres paient le loyer d'à côté.\nTu fais des tresses à Douala ? Donne-lui une carte où chaque coiffure ajoute un tampon. Si elle tarde à revenir, un rappel part tout seul sur son téléphone.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #tresses #coiffeuse",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "3d-mixte"
+  "style": "3d-mixte",
+  "ig_date": "2027-01-02",
+  "ig_heure": "10:00"
  },
  {
   "date": "2027-01-02",
@@ -1099,11 +1127,13 @@
   "video": "livre_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Trente livres par an. Combien chez toi ?\nTu as une librairie à Yaoundé ? Un tampon par livre, et un cadeau au bout. Ton lecteur suit sa carte sur son téléphone, et il pense à toi avant de commander ailleurs.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #librairie #lecture",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-02",
+  "ig_heure": "11:00"
  },
  {
   "date": "2027-01-02",
@@ -1111,11 +1141,13 @@
   "video": "restaurant_3d_01__bleu_brian.mp4",
   "dossier": "metiers_3d",
   "description": "Tes meilleurs clients habitent à trois rues. Ils ont juste oublié de revenir.\nTon restaurant est à Douala ? Une fois ta carte de fidélité dans leur téléphone, tu peux leur écrire le plat du jour. Le message arrive en notification, sans SMS à payer.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #restaurant #restaurateur",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "3d-blender"
+  "style": "3d-blender",
+  "ig_date": "2027-01-04",
+  "ig_heure": "10:00"
  },
  {
   "date": "2027-01-02",
@@ -1123,11 +1155,13 @@
   "video": "enfant_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Cinq ans de vêtements, c'est une cliente en or. Si elle revient.\nTu vends des vêtements d'enfants à Douala ? Il grandit, elle rachète. Avec ta carte de fidélité dans son téléphone, chaque taille de plus est un tampon chez toi.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #modeenfant #maman",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-02",
+  "ig_heure": "13:00"
  },
  {
   "date": "2027-01-02",
@@ -1135,11 +1169,13 @@
   "video": "boulangerie_01__orange_brian.mp4",
   "dossier": "metiers_fidelia",
   "description": "Plus un seul client n'achète son pain chez le voisin.\nTu as une boulangerie à Douala ? Il achète du pain tous les matins. Avec un tampon à chaque passage et un cadeau au bout, il a une raison de faire ces dix mètres de plus.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #boulangerie #boulanger",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "montage"
+  "style": "montage",
+  "ig_date": "2027-01-05",
+  "ig_heure": "10:00"
  },
  {
   "date": "2027-01-03",
@@ -1147,11 +1183,13 @@
   "video": "ongles_3d_01__vert_yvette.mp4",
   "dossier": "metiers_3d",
   "description": "Pas un ongle ne repousse sans que ta cliente revienne.\nTu es prothésiste ongulaire à Yaoundé ? Au bout de quelques semaines sans passage, un rappel part tout seul sur son téléphone. Tu n'as pas à courir après elle.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #ongles #nails",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "3d-blender"
+  "style": "3d-blender",
+  "ig_date": "2027-01-03",
+  "ig_heure": "12:00"
  },
  {
   "date": "2027-01-03",
@@ -1159,11 +1197,13 @@
   "video": "perruque_dessin_02.mp4",
   "dossier": "dessins",
   "description": "Trois femmes veulent la même perruque. Encore faut-il qu'elles retrouvent ta page.\nTu vends des perruques en ligne à Douala ? Envoie le lien de ta carte de fidélité par WhatsApp. Elle l'ajoute à son téléphone, et ta boutique ne se perd plus dans ses abonnements.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #perruque #venteenligne",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-02",
+  "ig_heure": "15:00"
  },
  {
   "date": "2027-01-03",
@@ -1171,11 +1211,13 @@
   "video": "fleuriste_jouet_01.mp4",
   "dossier": "jouets",
   "description": "Un bouquet en février, puis plus rien. Onze mois de fleurs à récupérer.\nTu es fleuriste à Yaoundé ? Il y a la fête des mères, les mariages, les anniversaires. Ta carte de fidélité reste dans son téléphone toute l'année, et tu peux lui écrire avant chaque date.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #fleuriste #bouquet",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "3d-mixte"
+  "style": "3d-mixte",
+  "ig_date": "2027-01-02",
+  "ig_heure": "14:00"
  },
  {
   "date": "2027-01-03",
@@ -1183,11 +1225,13 @@
   "video": "repare_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Troisième écran cassé cette année. C'est ton meilleur client. À condition qu'il te retrouve.\nTu répares des téléphones à Yaoundé ? Une fois l'écran changé, ajoute ta carte de fidélité sur l'appareil. À la prochaine chute, ton nom est déjà dedans.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #reparationtelephone #smartphone",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-02",
+  "ig_heure": "16:00"
  },
  {
   "date": "2027-01-03",
@@ -1195,11 +1239,13 @@
   "video": "contours_3d_03__jaune_jessica.mp4",
   "dossier": "contours",
   "description": "Si j'étais coiffeur, aucun client ne laisserait ses contours s'effacer.\nTu es coiffeur à Douala ? Des contours propres tiennent peu de temps, et ton client le sait. Ta carte de fidélité lui envoie un rappel sur son téléphone quand il tarde à revenir.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coiffeur #barbershop",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "3d-blender"
+  "style": "3d-blender",
+  "ig_date": "2027-01-05",
+  "ig_heure": "12:00"
  },
  {
   "date": "2027-01-03",
@@ -1207,11 +1253,13 @@
   "video": "jouet_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Il passe devant ta boutique tous les soirs. Et son argent passe avec lui.\nTu as un magasin de jouets à Douala ? Quand ce papa passe près de chez toi, ta carte de fidélité s'affiche sur son téléphone. Difficile de rentrer les mains vides.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #jouets #papa",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-02",
+  "ig_heure": "17:00"
  },
  {
   "date": "2027-01-03",
@@ -1219,11 +1267,13 @@
   "video": "jus_01__vert_ariane.mp4",
   "dossier": "metiers_fidelia",
   "description": "Ta cliente ne boit plus jamais son bissap ailleurs.\nTu vends des jus naturels à Yaoundé ? Elle scanne ton QR code, donne son prénom, et sa carte est prête. Ensuite, un tampon par bouteille.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #jusnaturel #bissap",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "montage"
+  "style": "montage",
+  "ig_date": "2027-01-04",
+  "ig_heure": "12:00"
  },
  {
   "date": "2027-01-03",
@@ -1231,11 +1281,13 @@
   "video": "epice_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Douze pots par an. Chez toi, ou chez un autre ?\nTu vends des épices à Yaoundé ? Un pot se vide sans prévenir. Avec ta carte de fidélité dans son téléphone, elle voit combien il lui en reste avant son cadeau, et elle rachète chez toi.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #epices #poivredepenja",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-02",
+  "ig_heure": "18:00"
  },
  {
   "date": "2027-01-03",
@@ -1243,11 +1295,13 @@
   "video": "cafe_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Un seul café, quatre heures à table. Et demain, il ira s'asseoir ailleurs.\nTu tiens un café à Yaoundé ? Lui, il vient déjà. Donne-lui une carte où chaque café compte, et il aura une raison de choisir ta table demain aussi.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #cafe #coffeeshop",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-03",
+  "ig_heure": "09:00"
  },
  {
   "date": "2027-01-04",
@@ -1255,11 +1309,13 @@
   "video": "restaurant_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Un beau dîner, et puis plus rien. Son prochain anniversaire, il le fête en face, avec toute sa famille.\nTu as un restaurant à Douala ? Le jour de son anniversaire, un message part tout seul depuis ta carte de fidélité. Il sait où réserver, et il ne vient pas seul.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hep Cats, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #restaurant #restaurateur",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-03",
+  "ig_heure": "11:00"
  },
  {
   "date": "2027-01-04",
@@ -1267,11 +1323,13 @@
   "video": "bougie_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Une bougie finit par s'éteindre. Une cliente aussi, si tu ne fais rien.\nTu vends des bougies à Douala ? Quand la sienne est finie, ta carte de fidélité est encore dans son téléphone. Un rappel, un tampon de plus, et elle en rallume une.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #bougie #parfumdinterieur",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-03",
+  "ig_heure": "13:00"
  },
  {
   "date": "2027-01-04",
@@ -1279,11 +1337,13 @@
   "video": "barbier_prix_3d_01__orange_denise.mp4",
   "dossier": "metiers_3d",
   "description": "Baisser tes prix, ton voisin peut le faire aussi. Et après ?\nTu es barbier à Yaoundé ? Récompense plutôt ceux qui reviennent. Un tampon par coupe, un cadeau quand la carte est pleine, et tout se passe dans leur téléphone.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbershop #barbier",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "3d-blender"
+  "style": "3d-blender",
+  "ig_date": "2027-01-06",
+  "ig_heure": "12:00"
  },
  {
   "date": "2027-01-04",
@@ -1291,11 +1351,13 @@
   "video": "lessive_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Neuf tampons sur du papier. Un tour de machine. Plus rien.\nTu laves et repasses le linge à Yaoundé ? Une carte dans le téléphone ne passe pas à la machine. Ton client garde ses tampons, et toi, tu n'as plus rien à réimprimer.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #lessive #repassage",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-03",
+  "ig_heure": "15:00"
  },
  {
   "date": "2027-01-04",
@@ -1303,11 +1365,13 @@
   "video": "coiffure_01__orange_charline.mp4",
   "dossier": "metiers_fidelia",
   "description": "Tes clientes ne vont plus jamais se faire tresser chez la voisine.\nTu as un salon de coiffure à Douala ? Chaque cliente peut partager ta carte sur WhatsApp. Son amie vient, et elles gagnent un bonus toutes les deux.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #tresses #coiffure",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "montage"
+  "style": "montage",
+  "ig_date": "2027-01-06",
+  "ig_heure": "14:00"
  },
  {
   "date": "2027-01-04",
@@ -1315,11 +1379,13 @@
   "video": "tasse_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Une tasse, c'est peu. Une cliente fidèle, c'est beaucoup.\nTu personnalises des tasses et des tee-shirts à Douala ? Elle a commandé pour un anniversaire, il y en aura d'autres. Ta carte de fidélité garde le contact entre deux commandes.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #teeshirtpersonnalise #mug",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-03",
+  "ig_heure": "16:00"
  },
  {
   "date": "2027-01-04",
@@ -1327,11 +1393,13 @@
   "video": "mode_jouet_01.mp4",
   "dossier": "jouets",
   "description": "Une robe par mois, douze par an. Elles sortent de quelle boutique ?\nTu as une boutique de mode à Douala ? Un nouvel arrivage, un message, et tes clientes le reçoivent en notification sur leur téléphone. Celles qui achètent gagnent un tampon.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hep Cats, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #boutique #mode",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "3d-mixte"
+  "style": "3d-mixte",
+  "ig_date": "2027-01-03",
+  "ig_heure": "14:00"
  },
  {
   "date": "2027-01-04",
@@ -1339,11 +1407,13 @@
   "video": "massage_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Son dos est en béton. Et ses six séances par an, tu les perds.\nTu fais des massages à Yaoundé ? Il se sent mieux, puis il oublie de reprendre rendez-vous. Ta carte de fidélité le relance toute seule après quelques semaines.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #massage #bienetre",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-03",
+  "ig_heure": "17:00"
  },
  {
   "date": "2027-01-05",
@@ -1351,11 +1421,13 @@
   "video": "ordi_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Il t'achète un ordinateur, et tu ne le revois plus. La souris, le sac, le chargeur, il les paie ailleurs.\nTu vends du matériel informatique à Yaoundé ? Donne-lui ta carte de fidélité avec l'ordinateur. Chaque accessoire acheté chez toi le rapproche d'un cadeau.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #ordinateur #informatique",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-03",
+  "ig_heure": "18:00"
  },
  {
   "date": "2027-01-05",
@@ -1363,11 +1435,13 @@
   "video": "maquilleuse_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Elle a sept mariages cette année. Sept maquillages, par toi ou par une autre.\nTu es maquilleuse à Douala ? Fais-lui scanner le QR code sur ton téléphone avant de ranger tes pinceaux. Au mariage suivant, ta carte est déjà dans son téléphone.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #maquilleuse #mariage",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-04",
+  "ig_heure": "09:00"
  },
  {
   "date": "2027-01-05",
@@ -1375,11 +1449,13 @@
   "video": "boulangerie_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Elle prend trois croissants, et tu ne connais même pas son nom. Demain, elle s'arrête ailleurs.\nTu as une boulangerie à Yaoundé ? Pour avoir ta carte de fidélité, elle donne juste son prénom. Demain, tu l'accueilles par son nom et tu ajoutes son tampon.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #boulangerie #boulanger",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-04",
+  "ig_heure": "11:00"
  },
  {
   "date": "2027-01-05",
@@ -1387,11 +1463,13 @@
   "video": "sport_dessin_01.mp4",
   "dossier": "dessins",
   "description": "En janvier, elle t'achète trois tenues. En février, elle revient ?\nTu vends des tenues de sport à Yaoundé ? Les bonnes résolutions passent, ta carte de fidélité reste dans son téléphone. Une nouvelle collection arrive, tu lui envoies un message.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #tenuedesport #fitness",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-04",
+  "ig_heure": "13:00"
  },
  {
   "date": "2027-01-05",
@@ -1399,11 +1477,13 @@
   "video": "barbier_humain_01.mp4",
   "dossier": "jouets",
   "description": "Vingt-six coupes par an, une seule chez toi. Les vingt-cinq autres ?\nTu es barbier à Yaoundé ? Il se coupe les cheveux toutes les deux semaines, chez toi ou chez un autre. Un tampon par coupe lui donne envie de finir sa carte dans ton fauteuil.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbier #barbershop",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "3d-humain"
+  "style": "3d-humain",
+  "ig_date": "2027-01-08",
+  "ig_heure": "09:00"
  },
  {
   "date": "2027-01-05",
@@ -1411,11 +1491,13 @@
   "video": "cuisine_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Elle a déjà sept poêles. C'est ta meilleure cliente, si tu penses à elle.\nTu vends des ustensiles de cuisine à Douala ? Celle-là reviendra pour la huitième poêle. Mets-lui une carte de fidélité dans son téléphone, et préviens-la dès le prochain arrivage.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #cuisine #ustensiles",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-04",
+  "ig_heure": "15:00"
  },
  {
   "date": "2027-01-06",
@@ -1423,11 +1505,13 @@
   "video": "import_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Dix messages par jour pour une seule vente. Et après le colis, plus rien.\nTu fais de l'import depuis la Chine ou Dubaï, à Yaoundé ? À la livraison, envoie le lien de ta carte par WhatsApp. Au prochain groupage, tes anciens clients reçoivent la nouvelle en premier.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #importchine #dubai",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-04",
+  "ig_heure": "16:00"
  },
  {
   "date": "2027-01-06",
@@ -1435,11 +1519,13 @@
   "video": "coiffure_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Toute la rue la regarde quand elle sort de chez toi. Deux mois après, c'est une autre qui la coiffe.\nTu as un salon de coiffure à Douala ? Elle est déjà contente de toi, il lui manque un rappel. Il part tout seul depuis ta carte de fidélité, rangée dans son téléphone.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #salondecoiffure #coiffeuse",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-04",
+  "ig_heure": "17:00"
  },
  {
   "date": "2027-01-06",
@@ -1447,11 +1533,13 @@
   "video": "barbier_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Il se taille la barbe tout seul. Toi, tu perds une visite par mois.\nTu es barbier à Douala ? Avec une carte à tampons, la taille de barbe compte autant que la coupe. Il laisse le rasoir à la maison et revient dans ton salon.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #barbier #barbe",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-04",
+  "ig_heure": "18:00"
  },
  {
   "date": "2027-01-06",
@@ -1459,11 +1547,13 @@
   "video": "drap_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Cinq ans dans les mêmes draps. Cinq ans sans rien t'acheter.\nTu vends du linge de lit à Yaoundé ? Elle ne pense pas à changer ses draps, elle attend une occasion. Un message sur son téléphone, depuis ta carte de fidélité, peut en être une.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #lingedelit #draps",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-05",
+  "ig_heure": "09:00"
  },
  {
   "date": "2027-01-06",
@@ -1471,11 +1561,13 @@
   "video": "patissier_jouet_01.mp4",
   "dossier": "jouets",
   "description": "Huit anniversaires dans une famille. Un seul gâteau chez toi. Le reste part ailleurs.\nTu es pâtissier à Douala ? Une seule cliente connaît huit dates d'anniversaire. Donne-lui une carte de fidélité où chaque gâteau compte, et elle te commandera les suivants.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hep Cats, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #patisserie #gateau",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "3d-mixte"
+  "style": "3d-mixte",
+  "ig_date": "2027-01-04",
+  "ig_heure": "14:00"
  },
  {
   "date": "2027-01-06",
@@ -1483,11 +1575,13 @@
   "video": "cours_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Il passe de six à quatorze. Et sa mère arrête les cours.\nTu donnes des cours à domicile à Douala ? La note est bonne, la maman est contente. C'est le moment de lui donner ta carte : elle peut la partager à ses amies sur WhatsApp.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coursadomicile #soutienscolaire",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-05",
+  "ig_heure": "11:00"
  },
  {
   "date": "2027-01-07",
@@ -1495,11 +1589,13 @@
   "video": "pressing_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Une robe de soirée par an. Le reste, elle le lave chez elle, sans toi.\nTu as un pressing à Yaoundé ? Les draps, les chemises, les rideaux, elle pourrait te les confier aussi. Avec un tampon à chaque dépôt, elle a une raison d'essayer.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #pressing #nettoyage",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-05",
+  "ig_heure": "13:00"
  },
  {
   "date": "2027-01-07",
@@ -1507,11 +1603,13 @@
   "video": "crochet_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Dix heures sur un seul sac. Pour une seule vente.\nTu fais du crochet à Yaoundé ? Celle qui a acheté le sac voudra peut-être le chapeau. Glisse le QR code de ta carte de fidélité dans le paquet, elle te retrouvera facilement.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #crochet #faitmain",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-05",
+  "ig_heure": "14:00"
  },
  {
   "date": "2027-01-07",
@@ -1519,11 +1617,13 @@
   "video": "karite_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Un seul pot, et elle ne revient pas. Pourtant, toute la famille se sert dedans.\nTu vends du karité à Douala ? Quand le pot est vide, toute la maison en réclame. Ta carte de fidélité est dans son téléphone, et le prochain pot ajoute un tampon.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #karite #gommage",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-05",
+  "ig_heure": "15:00"
  },
  {
   "date": "2027-01-07",
@@ -1531,11 +1631,13 @@
   "video": "wrap_jouet_01.mp4",
   "dossier": "jouets",
   "description": "Deux shawarmas par semaine, cent par an. Combien sont roulés chez toi ?\nTu tiens un snack à Yaoundé ? Quand il a faim et qu'il passe près de chez toi, ta carte de fidélité s'affiche sur son téléphone. Il lui manque deux tampons, il s'arrête.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #shawarma #streetfood",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "3d-mixte"
+  "style": "3d-mixte",
+  "ig_date": "2027-01-06",
+  "ig_heure": "10:00"
  },
  {
   "date": "2027-01-07",
@@ -1543,11 +1645,13 @@
   "video": "menager_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Un mixeur, ça dure cinq ans. Cinq ans sans revoir ton client ?\nTu vends de l'électroménager à Yaoundé ? Après le mixeur, il lui faudra un fer, une bouilloire, un ventilateur. Ta carte de fidélité garde le lien entre deux achats.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #electromenager #maison",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-05",
+  "ig_heure": "16:00"
  },
  {
   "date": "2027-01-07",
@@ -1555,11 +1659,13 @@
   "video": "graphiste_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Dix-sept versions du logo. Il paie une fois, et tu ne le revois plus.\nTu es graphiste à Douala ? Après le logo viennent les affiches, les menus, les cartes de visite. Envoie-lui ta carte de fidélité avec le fichier final, et chaque commande compte.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #graphiste #logo",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-05",
+  "ig_heure": "17:00"
  },
  {
   "date": "2027-01-08",
@@ -1567,11 +1673,13 @@
   "video": "visage_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Son kit dure deux mois. Dans deux mois, qui va lui vendre le suivant ?\nTu vends des soins du visage à Yaoundé ? Quand elle tarde à racheter, un rappel part tout seul sur son téléphone. Tu choisis le délai, la carte fait le reste.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #soinvisage #skincare",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-05",
+  "ig_heure": "18:00"
  },
  {
   "date": "2027-01-08",
@@ -1579,11 +1687,13 @@
   "video": "formation_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Tu passes ton temps à chercher de nouveaux élèves. Le plus facile à convaincre, tu l'as déjà.\nTu vends des formations en ligne depuis Douala ? Un élève content en amène d'autres. Avec ta carte de fidélité, il partage son lien sur WhatsApp, et son ami et lui gagnent un bonus.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #formationenligne #elearning",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-06",
+  "ig_heure": "09:00"
  },
  {
   "date": "2027-01-08",
@@ -1591,11 +1701,13 @@
   "video": "entretien_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Son bidon est vide. Elle va au plus près, et toi, tu perds la vente.\nTu vends des produits d'entretien à Yaoundé ? Elle rachète tous les mois, autant que ce soit chez toi. Un tampon par bidon, un cadeau quand la carte est pleine.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #produitsentretien #menage",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-06",
+  "ig_heure": "11:00"
  },
  {
   "date": "2027-01-08",
@@ -1603,11 +1715,13 @@
   "video": "barbe_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Il a trois poils et il t'achète une huile à barbe. Ne ris pas, ce client vaut cher.\nTu vends des produits pour la barbe à Douala ? Le flacon se vide, il en faut un autre. Avec ta carte de fidélité dans son téléphone, il sait où racheter et ce qu'il va gagner.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #barbe #huileabarbe",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-07",
+  "ig_heure": "09:00"
  },
  {
   "date": "2027-01-09",
@@ -1615,11 +1729,13 @@
   "video": "cm_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Elle te confie sa page. Au bout d'un mois, elle arrête.\nTu es community manager à Yaoundé ? Récompense les mois qui s'enchaînent : un tampon par mois de collaboration, et un visuel offert au bout. Ta cliente suit sa carte sur son téléphone.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #communitymanager #reseauxsociaux",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-06",
+  "ig_heure": "13:00"
  },
  {
   "date": "2027-01-09",
@@ -1627,11 +1743,13 @@
   "video": "langue_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Trois cours d'anglais, puis plus rien. Tu perds une élève.\nTu donnes des cours d'anglais à Douala ? Un tampon par cours, et elle voit ses progrès sur sa carte. Si elle disparaît deux semaines, un rappel part tout seul.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coursdanglais #langues",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-06",
+  "ig_heure": "15:00"
  },
  {
   "date": "2027-01-09",
@@ -1639,11 +1757,13 @@
   "video": "coachligne_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Une séance, elle va mieux, et tu ne la revois plus. Et si elle avait une raison de revenir ?\nTu es coach en ligne à Yaoundé ? Envoie ta carte de fidélité par WhatsApp après la première séance. Chaque rendez-vous ajoute un tampon, et le cadeau, c'est toi qui le choisis.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #coaching #coachenligne",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-06",
+  "ig_heure": "16:00"
  },
  {
   "date": "2027-01-09",
@@ -1651,11 +1771,13 @@
   "video": "institut_jouet_01.mp4",
   "dossier": "jouets",
   "description": "Un massage par an chez toi, le stress toute l'année. Fais-la revenir chaque mois.\nTu as un institut à Douala ? Elle en a besoin plus souvent qu'elle ne le croit. Avec ta carte de fidélité, un rappel arrive sur son téléphone quand elle n'est pas venue depuis longtemps.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #spa #massage",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "3d-mixte"
+  "style": "3d-mixte",
+  "ig_date": "2027-01-07",
+  "ig_heure": "10:00"
  },
  {
   "date": "2027-01-09",
@@ -1663,11 +1785,13 @@
   "video": "impression_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Cinq cents cartes de visite, et il ne revient plus pendant dix ans. Il lui faut pourtant des flyers et des menus.\nTu as une imprimerie à Douala ? Il commandera aussi des flyers et des tampons, si ton nom lui revient. Ta carte de fidélité reste dans son téléphone, avec un cadeau à la clé.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #imprimerie #cartedevisite",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-06",
+  "ig_heure": "17:00"
  },
  {
   "date": "2027-01-10",
@@ -1675,11 +1799,13 @@
   "video": "spa_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Elle vient une fois par an. Le reste de l'année, ta table est vide.\nTu as un spa à Yaoundé ? Une semaine creuse, tu envoies un message à tes clientes. Il s'affiche sur leur téléphone, depuis ta carte de fidélité.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #spa #institutdebeaute",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-06",
+  "ig_heure": "18:00"
  },
  {
   "date": "2027-01-10",
@@ -1687,11 +1813,13 @@
   "video": "salle_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Il paie un mois, il vient deux fois, et le mois suivant il ne paie plus.\nTu as une salle de sport à Douala ? Un tampon par séance, et il voit qu'il avance. Quand il ne vient plus, un rappel part tout seul avant qu'il abandonne.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #salledesport #fitness",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-07",
+  "ig_heure": "11:00"
  },
  {
   "date": "2027-01-10",
@@ -1699,11 +1827,13 @@
   "video": "boutique_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Elle essaie douze robes et n'en achète aucune. Comment la faire revenir ?\nTu as une boutique à Yaoundé ? Avant qu'elle sorte, fais-lui scanner ton QR code. Elle repart avec ta carte dans son téléphone, et tu peux la prévenir quand sa taille arrive.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #boutique #modefemme",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-07",
+  "ig_heure": "12:00"
  },
  {
   "date": "2027-01-10",
@@ -1711,11 +1841,13 @@
   "video": "para_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Il achète un pansement et tu l'oublies. Le savon et le dentifrice, il les prend au supermarché.\nTu as une parapharmacie à Douala ? Le savon, la crème, le dentifrice : chaque passage ajoute un tampon. Il prend l'habitude de tout acheter chez toi.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #parapharmacie #bienetre",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-07",
+  "ig_heure": "13:00"
  },
  {
   "date": "2027-01-11",
@@ -1723,11 +1855,13 @@
   "video": "parfum_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Son flacon dure six mois. Dans six mois, elle rachète, mais chez qui ?\nTu vends des parfums à Yaoundé ? Règle un rappel sur la durée d'un flacon. Il part tout seul depuis ta carte de fidélité, juste avant qu'elle en cherche un autre.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #parfum #parfumfemme",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-07",
+  "ig_heure": "14:00"
  },
  {
   "date": "2027-01-11",
@@ -1735,11 +1869,13 @@
   "video": "gateau_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Un gâteau par an, et tes factures chaque mois. Pourtant, chez elle, ils sont sept.\nTu fais des gâteaux à Douala ? Le jour de son anniversaire, un message part tout seul depuis ta carte de fidélité. Les six autres de la maison ont aussi une date.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #gateau #cakedesign",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "douala",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-07",
+  "ig_heure": "15:00"
  },
  {
   "date": "2027-01-11",
@@ -1747,10 +1883,12 @@
   "video": "jus_dessin_01.mp4",
   "dossier": "dessins",
   "description": "Un jus, et il disparaît. Demain, il boira celui d'à côté.\nTu vends des jus à Yaoundé ? Donne-lui une carte à tampons dès le premier verre. Elle est dans son téléphone, il n'a rien à installer, et le prochain passage compte déjà.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Wallpaper, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #jusnaturel #jusdefruits",
-  "essai": "non",
+  "essai": "oui",
   "instagram": "à programmer",
   "facebook": "à programmer",
   "lieu": "yaounde",
-  "style": "dessin"
+  "style": "dessin",
+  "ig_date": "2027-01-07",
+  "ig_heure": "16:00"
  }
 ]
