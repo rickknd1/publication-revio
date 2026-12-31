@@ -16,6 +16,10 @@ on:
         description: "Publier l'annonce unique décrite dans annonce.json"
         type: boolean
         default: false
+      textes:
+        description: "Mettre les descriptions du plan sur les Reels Facebook déjà programmés"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: publication
@@ -41,6 +45,9 @@ jobs:
         env:
           NOMS: ${{ inputs.remplacer }}
         run: python3 remplacer_facebook.py "$NOMS"
+      - name: Descriptions Facebook à jour
+        if: ${{ !inputs.essai && inputs.textes }}
+        run: python3 maj_facebook.py
       - name: Annonce unique
         if: ${{ !inputs.essai && inputs.annonce }}
         run: python3 annonce.py
