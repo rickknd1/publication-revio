@@ -36,7 +36,11 @@ def conteneur(params, it):
 
 
 def reel(it):
-    return conteneur({"media_type": "REELS", "caption": it["description"], "share_to_feed": "true", "video_url": MEDIAS + it["video"]}, it)
+    """« essai » à oui : Reel d'essai, montré aux non-abonnés et absent du profil tant que Rick ne le partage pas dans l'appli."""
+    p = {"media_type": "REELS", "caption": it["description"], "video_url": MEDIAS + it["video"]}
+    if it.get("essai") == "oui":
+        return conteneur({**p, "trial_params": json.dumps({"graduation_strategy": "MANUAL"})}, it)
+    return conteneur({**p, "share_to_feed": "true"}, it)
 
 
 def images(it):
@@ -76,7 +80,7 @@ def instagram(p, preparer):
                 if not mid:
                     cid = preparer(it); attendre(cid)
                     mid = appel("POST", f"{B}/{IG}/media_publish", {"creation_id": cid})["id"]
-                it["instagram"] = f"publié {maintenant:%Y-%m-%d %H:%M} · media {mid}"
+                it["instagram"] = f"publié {maintenant:%Y-%m-%d %H:%M} · media {mid}" + (" · essai" if it.get("essai") == "oui" else "")
                 print("Instagram :", it.get("video") or it["nom"])
                 if "fichiers" in it and it.get("facebook") == "oui":
                     try:
