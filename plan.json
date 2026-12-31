@@ -983,6 +983,20 @@
  },
  {
   "date": "2027-01-01",
+  "heure": "12:30",
+  "video": "contours_3d_01__orange_bill.mp4",
+  "dossier": "contours",
+  "description": "Deux semaines, et ses contours sont déjà flous. Il va chez qui ?\nTu es coiffeur à Douala ? Quand il tarde à revenir, ta carte de fidélité lui envoie un rappel sur son téléphone. Tu n'as pas à lui courir après.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Inspired, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coiffeur #barbershop",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "douala",
+  "style": "3d-blender",
+  "ig_date": "2027-01-01",
+  "ig_heure": "12:30"
+ },
+ {
+  "date": "2027-01-01",
   "heure": "13:00",
   "video": "restaurant_3d_01__rouge_yves.mp4",
   "dossier": "metiers_3d",
@@ -1008,6 +1022,20 @@
   "style": "dessin",
   "ig_date": "2027-01-01",
   "ig_heure": "15:00"
+ },
+ {
+  "date": "2027-01-01",
+  "heure": "15:30",
+  "video": "shawarma_01__jaune_harry.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Le soir, ton client a le choix entre trois stands. Pourquoi le tien ?\nTu vends des shawarmas à Yaoundé ? Un tampon par shawarma, le dixième offert. Sa carte est dans son téléphone, et il sait où il en est.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #shawarma #streetfood",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "yaounde",
+  "style": "montage",
+  "ig_date": "2027-01-01",
+  "ig_heure": "15:30"
  },
  {
   "date": "2027-01-01",
@@ -1109,6 +1137,20 @@
  },
  {
   "date": "2027-01-02",
+  "heure": "12:30",
+  "video": "contours_3d_02__vert_adam.mp4",
+  "dossier": "contours",
+  "description": "Si j'avais un salon, je ne laisserais pas un client oublier ses contours.\nTu as un salon de coiffure à Yaoundé ? Il scanne un QR code au comptoir, et ta carte est dans son téléphone. Un tampon par coupe, et la dixième peut être offerte.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbier #contours",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "yaounde",
+  "style": "3d-blender",
+  "ig_date": "2027-01-02",
+  "ig_heure": "12:30"
+ },
+ {
+  "date": "2027-01-02",
   "heure": "13:00",
   "video": "tresses_jouet_01.mp4",
   "dossier": "jouets",
@@ -1134,6 +1176,20 @@
   "style": "dessin",
   "ig_date": "2027-01-02",
   "ig_heure": "11:00"
+ },
+ {
+  "date": "2027-01-02",
+  "heure": "15:30",
+  "video": "shawarma_01__bleu_denise.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Il mange un shawarma ce soir. Il reste à savoir devant quel stand.\nTu as un stand de shawarma à Douala ? En fin d'après-midi, envoie un message à tes clients. Il arrive en notification, depuis ta carte de fidélité.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #shawarma #fastfood",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "douala",
+  "style": "montage",
+  "ig_date": "2027-01-02",
+  "ig_heure": "15:30"
  },
  {
   "date": "2027-01-02",
@@ -1235,6 +1291,20 @@
  },
  {
   "date": "2027-01-03",
+  "heure": "12:30",
+  "video": "contours_3d_03__rouge_adam.mp4",
+  "dossier": "contours",
+  "description": "Des contours, ça tient une semaine. Et ton client, tu le gardes combien de temps ?\nTu es barbier à Douala ? Avec une carte à tampons dans son téléphone, il a une raison de revenir s'asseoir chez toi, même si le voisin est plus près.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coiffeur #barbershop",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "douala",
+  "style": "3d-blender",
+  "ig_date": "2027-01-03",
+  "ig_heure": "12:30"
+ },
+ {
+  "date": "2027-01-03",
   "heure": "13:00",
   "video": "contours_3d_03__jaune_jessica.mp4",
   "dossier": "contours",
@@ -1260,6 +1330,20 @@
   "style": "dessin",
   "ig_date": "2027-01-02",
   "ig_heure": "17:00"
+ },
+ {
+  "date": "2027-01-03",
+  "heure": "15:30",
+  "video": "jus_01__violet_charline.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Il fait chaud, elle a soif, et elle achète au premier vendeur venu.\nTu as un bar à jus à Yaoundé ? Quand elle passe près de chez toi, ta carte de fidélité s'affiche sur son téléphone. Elle sait qu'un jus l'attend.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #jusnaturel #bissap",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "yaounde",
+  "style": "montage",
+  "ig_date": "2027-01-03",
+  "ig_heure": "15:30"
  },
  {
   "date": "2027-01-03",
@@ -1361,6 +1445,20 @@
  },
  {
   "date": "2027-01-04",
+  "heure": "12:30",
+  "video": "contours_3d_01__vert_daniel.mp4",
+  "dossier": "contours",
+  "description": "Il est sorti de chez toi tout propre. Un mois après, c'est le voisin qui le coiffe.\nTu tiens un salon à Yaoundé ? Ta carte de fidélité reste dans le téléphone de ton client et lui rappelle de passer. Rien à installer pour lui.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hustle, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbier #contours",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "yaounde",
+  "style": "3d-blender",
+  "ig_date": "2027-01-04",
+  "ig_heure": "12:30"
+ },
+ {
+  "date": "2027-01-04",
   "heure": "13:00",
   "video": "coiffure_01__orange_charline.mp4",
   "dossier": "metiers_fidelia",
@@ -1386,6 +1484,20 @@
   "style": "dessin",
   "ig_date": "2027-01-03",
   "ig_heure": "16:00"
+ },
+ {
+  "date": "2027-01-04",
+  "heure": "15:30",
+  "video": "shawarma_01__orange_henri.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Son ami goûte ton shawarma, et il revient avec deux autres.\nTu vends des shawarmas à Douala ? Ton client partage ta carte sur WhatsApp, son ami vient, et ils gagnent un bonus tous les deux.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #shawarma #fastfood",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "douala",
+  "style": "montage",
+  "ig_date": "2027-01-04",
+  "ig_heure": "15:30"
  },
  {
   "date": "2027-01-04",
@@ -1445,6 +1557,20 @@
  },
  {
   "date": "2027-01-05",
+  "heure": "12:30",
+  "video": "contours_3d_02__orange_bella.mp4",
+  "dossier": "contours",
+  "description": "Ton client ramène son ami. Et toi, tu le remercies comment ?\nTu es coiffeur à Douala ? Chaque client peut partager ta carte de fidélité sur WhatsApp. Quand son ami vient, ils gagnent un bonus tous les deux.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coiffeur #barbershop",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "douala",
+  "style": "3d-blender",
+  "ig_date": "2027-01-05",
+  "ig_heure": "12:30"
+ },
+ {
+  "date": "2027-01-05",
   "heure": "13:00",
   "video": "boulangerie_dessin_01.mp4",
   "dossier": "dessins",
@@ -1456,6 +1582,20 @@
   "style": "dessin",
   "ig_date": "2027-01-04",
   "ig_heure": "11:00"
+ },
+ {
+  "date": "2027-01-05",
+  "heure": "15:30",
+  "video": "shawarma_01__rouge_brian.mp4",
+  "dossier": "metiers_fidelia",
+  "description": "Le stand d'en face est plein. Le tien attend.\nTu tiens un stand de shawarma à Yaoundé ? Pose un QR code sur le comptoir. Pendant que la viande grille, ton client prend sa carte et gagne son premier tampon.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #shawarma #streetfood",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "yaounde",
+  "style": "montage",
+  "ig_date": "2027-01-05",
+  "ig_heure": "15:30"
  },
  {
   "date": "2027-01-05",
@@ -1529,6 +1669,20 @@
  },
  {
   "date": "2027-01-06",
+  "heure": "12:30",
+  "video": "contours_3d_03__orange_will.mp4",
+  "dossier": "contours",
+  "description": "Un salon ne vit pas longtemps avec les clients de passage.\nTu as un salon à Yaoundé ? Dix tampons, une coupe offerte. Ton client suit sa carte sur son téléphone, et il sait combien de passages il lui reste.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbier #contours",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "yaounde",
+  "style": "3d-blender",
+  "ig_date": "2027-01-06",
+  "ig_heure": "12:30"
+ },
+ {
+  "date": "2027-01-06",
   "heure": "13:00",
   "video": "barbier_dessin_01.mp4",
   "dossier": "dessins",
@@ -1540,6 +1694,20 @@
   "style": "dessin",
   "ig_date": "2027-01-04",
   "ig_heure": "18:00"
+ },
+ {
+  "date": "2027-01-06",
+  "heure": "15:30",
+  "video": "jus_01__edge_emma.mp4",
+  "dossier": "jus",
+  "description": "Sous le soleil, elle marche. Et elle passe devant ton bar sans s'arrêter.\nTu vends des jus naturels à Douala ? Avec ta carte de fidélité dans son téléphone, chaque verre compte. Au dixième, tu lui en offres un.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Digital Lemonade, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #jusnaturel #jusdefruits",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "douala",
+  "style": "montage",
+  "ig_date": "2027-01-06",
+  "ig_heure": "15:30"
  },
  {
   "date": "2027-01-06",
@@ -1610,6 +1778,20 @@
   "style": "dessin",
   "ig_date": "2027-01-05",
   "ig_heure": "14:00"
+ },
+ {
+  "date": "2027-01-07",
+  "heure": "12:30",
+  "video": "contours_3d_01__rouge_brian.mp4",
+  "dossier": "contours",
+  "description": "Ses contours repoussent. C'est le bon moment pour lui écrire.\nTu es barbier à Douala ? Tu choisis le délai, et le rappel part tout seul depuis ta carte de fidélité. Il le voit sur l'écran de son téléphone.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hep Cats, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coiffeur #barbershop",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "douala",
+  "style": "3d-blender",
+  "ig_date": "2027-01-07",
+  "ig_heure": "12:30"
  },
  {
   "date": "2027-01-07",
@@ -1697,6 +1879,20 @@
  },
  {
   "date": "2027-01-08",
+  "heure": "12:30",
+  "video": "contours_3d_02__rouge_daniel.mp4",
+  "dossier": "contours",
+  "description": "Il aime ta coupe. Il a juste oublié de revenir.\nTu as un barbershop à Yaoundé ? Une carte de fidélité dans son téléphone garde ton nom sous ses yeux. Quand il passe près du salon, elle s'affiche.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbier #contours",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "yaounde",
+  "style": "3d-blender",
+  "ig_date": "2027-01-08",
+  "ig_heure": "12:30"
+ },
+ {
+  "date": "2027-01-08",
   "heure": "13:00",
   "video": "entretien_dessin_01.mp4",
   "dossier": "dessins",
@@ -1750,6 +1946,20 @@
   "style": "dessin",
   "ig_date": "2027-01-06",
   "ig_heure": "15:00"
+ },
+ {
+  "date": "2027-01-09",
+  "heure": "12:30",
+  "video": "contours_3d_03__vert_harry.mp4",
+  "dossier": "contours",
+  "description": "Le coiffeur d'à côté attend que ton client t'oublie.\nTu es coiffeur à Douala ? Donne-lui ta carte de fidélité avant qu'il quitte le fauteuil. Il scanne, il donne son prénom, et son premier tampon est posé.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funky Chunk, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #coiffeur #barbershop",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "douala",
+  "style": "3d-blender",
+  "ig_date": "2027-01-09",
+  "ig_heure": "12:30"
  },
  {
   "date": "2027-01-09",
@@ -1820,6 +2030,20 @@
   "style": "dessin",
   "ig_date": "2027-01-07",
   "ig_heure": "11:00"
+ },
+ {
+  "date": "2027-01-10",
+  "heure": "12:30",
+  "video": "contours_3d_02__jaune_brian.mp4",
+  "dossier": "contours",
+  "description": "Quatre semaines sans le voir. Tu as perdu une coupe, peut-être un client.\nTu tiens un salon de coiffure à Yaoundé ? Tu vois qui revient et qui ne vient plus. Pour les absents, ta carte de fidélité envoie un rappel toute seule.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Life of Riley, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #barbier #contours",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "non prévu",
+  "lieu": "yaounde",
+  "style": "3d-blender",
+  "ig_date": "2027-01-10",
+  "ig_heure": "12:30"
  },
  {
   "date": "2027-01-10",
