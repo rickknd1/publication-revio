@@ -12,6 +12,8 @@ maintenant = dt.datetime.now(TZ)
 lire = lambda p: json.load(open(p, encoding="utf-8"))
 heure = lambda it: dt.datetime.strptime(f"{it['date']} {it['heure']}", "%Y-%m-%d %H:%M").replace(tzinfo=TZ)
 
+heure_ig = lambda it: heure({"date": it.get("ig_date", it["date"]), "heure": it.get("ig_heure", it["heure"])})  # horaire propre à Instagram, sinon celui du plan
+
 
 def ecrire(p, d):
     json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -70,9 +72,9 @@ def deja_en_ligne(it):
 def instagram(p, preparer):
     plan = lire(p)
     for it in plan:
-        if it["instagram"] != "à programmer" or heure(it) > maintenant:
+        if it["instagram"] != "à programmer" or heure_ig(it) > maintenant:
             continue
-        if maintenant - heure(it) > RETARD_MAX:
+        if maintenant - heure_ig(it) > RETARD_MAX:
             it["instagram"] = "raté (plus de 10 h de retard)"
         else:
             try:
@@ -138,7 +140,9 @@ def essai():
             absents.append(n)
     print(len(noms), "fichiers attendus,", len(absents), "absents", absents)
     for nom, lot, f in (("Reel", plan, reel), ("carrousel", [x for x in posts if len(x["fichiers"]) > 1], images)):
-        it = next(x for x in lot if x["instagram"] == "à programmer")
+        it = next((x for x in lot if x["instagram"] == "à programmer"), None)
+        if not it:
+            print(nom, ": plus rien à programmer"); continue
         attendre(f(dict(it))); print(nom, "accepté par Instagram, non publié")
     if absents:
         raise SystemExit(1)
