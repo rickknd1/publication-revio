@@ -6,12 +6,9 @@ import datetime as dt, json, random, re, sys, time, unicodedata
 from meta import B, IG, PAGE, appel
 
 LIEN = "https://fidelite.eoweb.site/creer-un-compte"
-TUTO = "https://fidelite.eoweb.site/tuto"
-MESSAGE = ("Bonjour et merci pour ton commentaire ! 👋\n\n"
-           "Voici le lien pour créer la carte de fidélité de ton commerce, gratuitement :\n" + LIEN + "\n\n"
-           "Et le tuto vidéo pour la créer pas à pas :\n" + TUTO + "\n\n"
-           "Créer la carte prend deux minutes. Tes clients l'ajoutent dans leur téléphone en scannant un QR code, sans appli à installer.\n\n"
-           "Une question ? Réponds simplement à ce message. L'équipe Revio")
+MESSAGE = ("Merci pour ton commentaire !\n\n"
+           "Crée ta carte de fidélité gratuitement ici :\n" + LIEN + "\n\n"
+           "Une question ? Écris-nous ici.")
 REPONSES = ["C'est envoyé en DM 📩", "Envoyé en DM 📩", "Regarde tes DM 📩", "Le lien est dans tes DM 📩"]
 essai = "--essai" in sys.argv
 norm = lambda t: "".join(c for c in unicodedata.normalize("NFD", (t or "").lower()) if unicodedata.category(c) != "Mn")
@@ -19,7 +16,18 @@ etat = json.load(open("dm_etat.json", encoding="utf-8"))
 deja, faits, echecs = set(etat["traites"]), 0, 0
 moi = appel("GET", f"{B}/{IG}", {"fields": "username"})["username"]
 limite = dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=6)
-for m in appel("GET", f"{B}/{IG}/media", {"fields": "id,comments_count", "limit": "50"}).get("data", []):
+medias = {m["id"]: m for m in appel("GET", f"{B}/{IG}/media", {"fields": "id,comments_count", "limit": "100"}).get("data", [])}
+# Les Reels d'essai peuvent manquer dans cette liste : on ajoute les publications du plan des 7 derniers jours.
+depuis = (limite - dt.timedelta(days=1)).strftime("%Y-%m-%d")
+plan = [re.match(r"publié (\S+) \S+ · media (\d+)", x["instagram"]) for x in json.load(open("plan.json", encoding="utf-8"))]
+manquants = [r[2] for r in plan if r and r[1] >= depuis and r[2] not in medias]
+print(len(medias), "publications listées,", len(manquants), "ajoutées depuis le plan")
+for i in manquants:
+    try:
+        medias[i] = appel("GET", f"{B}/{i}", {"fields": "id,comments_count"})
+    except RuntimeError as e:
+        print("Publication illisible :", e)   # archivée ou supprimée
+for m in medias.values():
     if not m.get("comments_count"):
         continue
     for c in appel("GET", f"{B}/{m['id']}/comments", {"fields": "id,text,timestamp,username", "limit": "100"}).get("data", []):
