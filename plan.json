@@ -997,6 +997,20 @@
  },
  {
   "date": "2027-01-01",
+  "heure": "12:45",
+  "video": "salon_beaute_3d_01.mp4",
+  "dossier": "metiers_3d",
+  "description": "Si j'ouvrais un salon de beauté, aucune cliente ne m'oublierait.\nTu fais les cils, les ongles ou les tresses à Douala ? Ta cliente scanne une fois, et ta carte de fidélité reste dans son téléphone, sans appli à installer. Quand elle tarde à revenir, la carte lui écrit toute seule.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #salondebeaute #onglerie",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "programmé (API) · video 2361297604664621",
+  "lieu": "douala",
+  "style": "3d-blender",
+  "ig_date": "2027-01-01",
+  "ig_heure": "12:45"
+ },
+ {
+  "date": "2027-01-01",
   "heure": "13:00",
   "video": "restaurant_3d_01__rouge_yves.mp4",
   "dossier": "metiers_3d",
@@ -1078,20 +1092,6 @@
   "style": "dessin",
   "ig_date": "2027-01-01",
   "ig_heure": "16:00"
- },
- {
-  "date": "2027-01-01",
-  "heure": "18:00",
-  "video": "cafe_3d_01__bleu_brian.mp4",
-  "dossier": "metiers_3d",
-  "description": "Si j'ouvrais un café, je n'aurais jamais un après-midi vide.\nTu as un café à Yaoundé ? Un après-midi calme, tu envoies un message à tes clients. Il arrive en notification sur leur téléphone, depuis ta carte de fidélité.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #cafe #coffeeshop",
-  "essai": "oui",
-  "instagram": "à programmer",
-  "facebook": "programmé (API) · video 1572464884933296",
-  "lieu": "yaounde",
-  "style": "3d-blender",
-  "ig_date": "2027-01-01",
-  "ig_heure": "14:00"
  },
  {
   "date": "2027-01-02",
@@ -1246,20 +1246,6 @@
   "style": "montage",
   "ig_date": "2027-01-05",
   "ig_heure": "10:00"
- },
- {
-  "date": "2027-01-02",
-  "heure": "19:00",
-  "video": "salon_beaute_3d_01.mp4",
-  "dossier": "metiers_3d",
-  "description": "Si j'ouvrais un salon de beauté, aucune cliente ne m'oublierait.\nTu fais les cils, les ongles ou les tresses à Douala ? Ta cliente scanne une fois, et ta carte de fidélité reste dans son téléphone, sans appli à installer. Quand elle tarde à revenir, la carte lui écrit toute seule.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Groove Grove, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #salondebeaute #onglerie",
-  "essai": "oui",
-  "instagram": "à programmer",
-  "facebook": "programmé (API) · video 2361297604664621",
-  "lieu": "douala",
-  "style": "3d-blender",
-  "ig_date": "2027-01-02",
-  "ig_heure": "19:00"
  },
  {
   "date": "2027-01-03",
@@ -1862,6 +1848,20 @@
   "style": "dessin",
   "ig_date": "2027-01-05",
   "ig_heure": "16:00"
+ },
+ {
+  "date": "2027-01-07",
+  "heure": "17:00",
+  "video": "cafe_3d_01__bleu_brian.mp4",
+  "dossier": "metiers_3d",
+  "description": "Si j'ouvrais un café, je n'aurais jamais un après-midi vide.\nTu as un café à Yaoundé ? Un après-midi calme, tu envoies un message à tes clients. Il arrive en notification sur leur téléphone, depuis ta carte de fidélité.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Funkorama, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #cafe #coffeeshop",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "programmé (API) · video 1572464884933296",
+  "lieu": "yaounde",
+  "style": "3d-blender",
+  "ig_date": "2027-01-07",
+  "ig_heure": "17:00"
  },
  {
   "date": "2027-01-07",
