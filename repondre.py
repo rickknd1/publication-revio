@@ -1,4 +1,4 @@
-"""Commentaire « CARTE » sous une publication Revio : message privé avec le lien, puis courte réponse publique.
+"""Commentaire « CARTE » (ou « CARD » en anglais) sous une publication Revio : message privé avec le lien, puis courte réponse publique.
 Le dépôt est public : aucun pseudo ni texte de commentaire n'est affiché ou enregistré, seulement l'identifiant du commentaire.
   python repondre.py [--essai]     (--essai : compte sans rien envoyer)
 """
@@ -10,6 +10,11 @@ MESSAGE = ("Merci pour ton commentaire !\n\n"
            "Crée ta carte de fidélité gratuitement ici :\n" + LIEN + "\n\n"
            "Une question ? Écris-nous ici.")
 REPONSES = ["C'est envoyé en DM 📩", "Envoyé en DM 📩", "Regarde tes DM 📩", "Le lien est dans tes DM 📩"]
+# Vidéos en anglais : « Comment CARD »
+MESSAGE_EN = ("Thanks for your comment!\n\n"
+              "Create your loyalty card for free here:\n" + LIEN + "\n\n"
+              "The sign-up page is in French for now. Any question, just reply here and we'll help you.")
+REPONSES_EN = ["Sent in your DMs 📩", "Check your DMs 📩", "The link is in your DMs 📩"]
 essai = "--essai" in sys.argv
 norm = lambda t: "".join(c for c in unicodedata.normalize("NFD", (t or "").lower()) if unicodedata.category(c) != "Mn")
 etat = json.load(open("dm_etat.json", encoding="utf-8"))
@@ -32,16 +37,16 @@ for m in medias.values():
         continue
     for c in appel("GET", f"{B}/{m['id']}/comments", {"fields": "id,text,timestamp,username", "limit": "100"}).get("data", []):
         quand = dt.datetime.strptime(c["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
-        if c["id"] in deja or quand < limite or c.get("username") == moi or faits >= 25 or not re.search(r"\bcartes?\b", norm(c.get("text"))):
+        if c["id"] in deja or quand < limite or c.get("username") == moi or faits >= 25 or not re.search(r"\b(cartes?|cards?)\b", norm(c.get("text"))):
             continue
-        faits += 1
+        faits += 1; anglais = not re.search(r"\bcartes?\b", norm(c.get("text")))
         if essai:
             continue
         etat["traites"].append(c["id"])
         json.dump(etat, open("dm_etat.json", "w", encoding="utf-8"), indent=1)
         try:
-            appel("POST", f"{B}/{PAGE}/messages", {"recipient": json.dumps({"comment_id": c["id"]}), "message": json.dumps({"text": MESSAGE})})
-            appel("POST", f"{B}/{c['id']}/replies", {"message": random.choice(REPONSES)})
+            appel("POST", f"{B}/{PAGE}/messages", {"recipient": json.dumps({"comment_id": c["id"]}), "message": json.dumps({"text": MESSAGE_EN if anglais else MESSAGE})})
+            appel("POST", f"{B}/{c['id']}/replies", {"message": random.choice(REPONSES_EN if anglais else REPONSES)})
         except Exception as e:
             echecs += 1; print("ÉCHEC message ou réponse :", e)
         time.sleep(random.uniform(4, 10))
