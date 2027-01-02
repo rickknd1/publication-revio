@@ -1233,7 +1233,8 @@
   "ig_heure": "15:30",
   "erreurs": [
    "01-02 15:31 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
-   "01-02 15:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
+   "01-02 15:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
+   "01-02 16:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
   ]
  },
  {
@@ -1336,7 +1337,8 @@
    "01-02 15:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
    "01-02 15:16 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
    "01-02 15:31 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
-   "01-02 15:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
+   "01-02 15:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
+   "01-02 16:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
   ]
  },
  {
@@ -1365,7 +1367,10 @@
   "lieu": "yaounde",
   "style": "dessin",
   "ig_date": "2027-01-02",
-  "ig_heure": "16:00"
+  "ig_heure": "16:00",
+  "erreurs": [
+   "01-02 16:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
+  ]
  },
  {
   "date": "2027-01-03",
@@ -1585,7 +1590,7 @@
   "description": "Une robe par mois, douze par an. Elles sortent de quelle boutique ?\nTu as une boutique de mode à Douala ? Un nouvel arrivage, un message, et tes clientes le reçoivent en notification sur leur téléphone. Celles qui achètent gagnent un tampon.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Hep Cats, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #douala #boutique #mode",
   "essai": "oui",
   "instagram": "à programmer",
-  "facebook": "à programmer",
+  "facebook": "programmé (API) · video 2681375198990458",
   "lieu": "douala",
   "style": "3d-mixte",
   "ig_date": "2027-01-03",
