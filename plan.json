@@ -1241,7 +1241,8 @@
    "01-02 17:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
    "01-02 17:16 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
    "01-02 17:31 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
-   "01-02 17:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
+   "01-02 17:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
+   "01-02 18:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
   ]
  },
  {
@@ -1352,7 +1353,8 @@
    "01-02 17:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
    "01-02 17:16 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
    "01-02 17:31 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
-   "01-02 17:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
+   "01-02 17:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
+   "01-02 18:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
   ]
  },
  {
@@ -1390,7 +1392,8 @@
    "01-02 17:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
    "01-02 17:16 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
    "01-02 17:31 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
-   "01-02 17:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
+   "01-02 17:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
+   "01-02 18:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
   ]
  },
  {
@@ -1438,7 +1441,8 @@
    "01-02 17:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
    "01-02 17:16 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
    "01-02 17:31 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
-   "01-02 17:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
+   "01-02 17:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
+   "01-02 18:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
   ]
  },
  {
@@ -1481,7 +1485,10 @@
   "lieu": "yaounde",
   "style": "dessin",
   "ig_date": "2027-01-02",
-  "ig_heure": "18:00"
+  "ig_heure": "18:00",
+  "erreurs": [
+   "01-02 18:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
+  ]
  },
  {
   "date": "2027-01-03",
@@ -1631,7 +1638,7 @@
   "description": "Son dos est en béton. Et ses six séances par an, tu les perds.\nTu fais des massages à Yaoundé ? Il se sent mieux, puis il oublie de reprendre rendez-vous. Ta carte de fidélité le relance toute seule après quelques semaines.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Easy Lemon, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #massage #bienetre",
   "essai": "oui",
   "instagram": "à programmer",
-  "facebook": "à programmer",
+  "facebook": "programmé (API) · video 1508924304662614",
   "lieu": "yaounde",
   "style": "dessin",
   "ig_date": "2027-01-03",
