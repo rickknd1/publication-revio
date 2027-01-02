@@ -1165,6 +1165,20 @@
  },
  {
   "date": "2027-01-02",
+  "dossier": "metiers_3d",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "style": "3d-blender",
+  "ig_date": "2027-01-02",
+  "heure": "12:45",
+  "ig_heure": "12:45",
+  "video": "cafe_annee_fr_3d_01.mp4",
+  "description": "Bonne année, Bastos ! Mais ton café, on l'oublie.\nEn 2027, mets ta carte de fidélité dans le téléphone de tes clients. Ils scannent ton affiche, tournent la roue, et ta carte leur souhaite la bonne année. De Bastos à Biyem-Assi, à Yaoundé, sans appli à installer.\nCommente CARTE, on crée la tienne gratuitement.\n\nMusique : Carefree, Kevin MacLeod (incompetech.com), licence CC BY 4.0\n\n#cameroun #afrique #yaounde #bonneannee #cafe",
+  "lieu": "yaounde"
+ },
+ {
+  "date": "2027-01-02",
   "heure": "13:00",
   "video": "tresses_jouet_01.mp4",
   "dossier": "jouets",
@@ -1190,6 +1204,19 @@
   "style": "dessin",
   "ig_date": "2027-01-02",
   "ig_heure": "11:00"
+ },
+ {
+  "date": "2027-01-02",
+  "dossier": "metiers_3d",
+  "essai": "oui",
+  "instagram": "à programmer",
+  "facebook": "à programmer",
+  "style": "3d-blender",
+  "ig_date": "2027-01-02",
+  "heure": "14:30",
+  "ig_heure": "14:30",
+  "video": "cafe_annee_en_3d_01.mp4",
+  "description": "Happy New Year, Buea! Your coffee is good, but people forget you.\nIn 2027, put your loyalty card in your customers' phones. They scan your poster, spin the wheel, and your card wishes them a Happy New Year. From Molyko to Limbe, no app to install.\nWrite CARD in the comments and we'll set yours up for free.\n\nMusic: Carefree, Kevin MacLeod (incompetech.com), CC BY 4.0 licence\n\n#cameroon #africa #buea #happynewyear #coffeeshop"
  },
  {
   "date": "2027-01-02",
