@@ -1232,7 +1232,8 @@
   "ig_date": "2027-01-02",
   "ig_heure": "15:30",
   "erreurs": [
-   "01-02 15:31 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
+   "01-02 15:31 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
+   "01-02 15:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
   ]
  },
  {
@@ -1334,7 +1335,8 @@
   "erreurs": [
    "01-02 15:01 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
    "01-02 15:16 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
-   "01-02 15:31 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
+   "01-02 15:31 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)",
+   "01-02 15:46 instagram : Meta : User is performing too many actions (code 9/2207078, HTTP 400)"
   ]
  },
  {
